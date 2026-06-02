@@ -1,0 +1,53 @@
+site_name: Ilium & Helos Documentation
+nav:
+  - Home: index.md
+  - Architecture:
+      - Overview: architecture/overview.md
+      - Daimon System: architecture/daimon-system.md
+      - Helos Backend: architecture/helos-backend.md
+      - Event System: architecture/event-system.md
+      - Frontend: architecture/frontend.md
+      - Analysis: architecture/architecture-analysis.md
+      - Design Philosophy: design-philosophy.md
+  - Daimons:
+      - Thoth (Research): daimons/thoth.md
+      - Ptah (Development): daimons/ptah.md
+      - Seshat (System Admin): daimons/seshat.md
+      - Maat (Philosophy): daimons/maat.md
+      - Anpu (Creation): daimons/anpu.md
+  - Guides:
+      - Development: guides/development.md
+      - Setup: guides/setup.md
+      - Quickstart: guides/quickstart.md
+      - Frontend Launch: guides/frontend-launch.md
+  - Agents:
+      - Search API: agents/ilium-search-api.md
+      - Vault Watcher: agents/ilium-real-time-vault-watcher.md
+      - Context Compression: agents/ilium-context-compression-engine.md
+  - Components:
+      - Trusted Interfaces: components/trusted-component-interfaces.md
+  - Protocols:
+      - Documentation Standards: protocols/documentation-standards.md
+      - Hand-off Protocol: protocols/hand-off.md
+      - Coding Standards: protocols/coding-standards.md
+  - Usage:
+      - Search API: usage/search-api.md
+      - Search API CLI: usage/search_api_cli.md
+      - Context Compression CLI: usage/context_compression_cli.md
+      - Vault Watcher CLI: usage/vault-watcher_cli.md
+  - Backlog:
+      - Context Compression: backlog/feature_context_compression.md
+      - Search API: backlog/feature_search_api.md
+      - Vault Watcher: backlog/feature_vault_watcher.md
+
+theme:
+  name: material
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - footnotes
+  - attr_list
+  - admonition
+  - codehilite
+  - tables

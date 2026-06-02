@@ -1,0 +1,34 @@
+capabilities:
+- research
+- summarize
+- answer
+constraints: []
+metadata:
+  actions:
+  - description: Run a research query and return a synthesized summary.
+    name: research
+    parameters:
+      depth: '{{ default_research_depth }}'
+    skill: research_pipeline
+  - description: Condense a given text into key points.
+    name: summarize
+    parameters:
+      max_points: 5
+    skill: summarize_text
+  - description: Answer a question using the agent's internal knowledge and reasoning.
+    name: answer
+    parameters:
+      temperature: 0.3
+    skill: llm_answer
+  default_research_depth: quick
+  description: 'The helos-default agent is designed to be a versatile starting point
+    for interacting with the Helos system. It can perform research tasks, summarize
+    information, and answer questions using its integrated knowledge. This agent is
+    suitable for users who want a ready-to-use assistant without specialized domain
+    focus.
+
+    '
+  persona: scribe
+name: helos-default
+purpose: A general-purpose assistant agent for Helos, capable of research, summarization,
+  and basic reasoning.

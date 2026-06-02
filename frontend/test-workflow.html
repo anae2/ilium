@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PKA Workflow Canvas Test</title>
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        #root { width: 800px; height: 600px; border: 1px solid #ccc; }
+        .agent-node { 
+            background: #f0f0f0; 
+            border: 2px solid #007bff; 
+            border-radius: 8px; 
+            padding: 16px; 
+            margin: 16px; 
+            width: 200px;
+        }
+        .agent-header { 
+            background: #007bff; 
+            color: white; 
+            padding: 8px; 
+            border-radius: 4px 4px 0 0;
+            margin: -16px -16px 16px -16px;
+        }
+        .agent-status { 
+            display: inline-block; 
+            padding: 2px 8px; 
+            border-radius: 12px; 
+            font-size: 12px; 
+            margin-left: 8px;
+        }
+        .status-idle { background: #9e9e9e; color: white; }
+        .status-thinking { background: #ffc107; color: black; }
+        .status-executing { background: #4caf50; color: white; }
+        .status-waiting { background: #2196f3; color: white; }
+        .status-error { background: #f44336; color: white; }
+        .agent-activity { 
+            font-size: 14px; 
+            color: #666; 
+            margin-top: 8px;
+            min-height: 40px;
+        }
+    </style>
+</head>
+<body>
+    <h1>PKA Workflow Canvas Test</h1>
+    <div id="root"></div>
+
+    <script type="text/babel">
+        // Mock agent data
+        const mockAgents = {
+            feature_developer: {
+                id: 'feature_developer',
+                name: 'Feature Developer',
+                type: 'coding',
+                status: 'idle',
+                activity: 'Ready for feature development',
+                tooltip: 'Implements new features based on requirements'
+            },
+            debugger: {
+                id: 'debugger',
+                name: 'Debugger',
+                type: 'coding',
+                status: 'executing',
+                activity: 'Diagnosing null pointer exception in auth module',
+                tooltip: 'Identifies, diagnoses, and fixes bugs in the codebase'
+            },
+            optimizer: {
+                id: 'optimizer',
+                name: 'Optimizer',
+                type: 'coding',
+                status: 'waiting',
+                activity: 'Waiting for dependency analysis to complete',
+                tooltip: 'Analyzes and improves performance, token usage, and efficiency'
+            },
+            architecture_designer: {
+                id: 'architecture_designer',
+                name: 'Architecture Designer',
+                type: 'architecture',
+                status: 'thinking',
+                activity: 'Designing microservices architecture for PKA',
+                tooltip: 'Designs system architecture and makes high-level structural decisions'
+            }
+        };
+
+        // AgentNode Component
+        const AgentNode = ({ agent }) => {
+            const statusClass = `status-${agent.status}`;
+            const iconMap = {
+                coding: '💻',
+                research: '🔍',
+                quality: '🛡️',
+                architecture: '🏗️',
+                orchestration: '⚡',
+                memory: '🧠',
+                default: '🤖'
+            };
+            const icon = iconMap[agent.type.toLowerCase()] || iconMap.default;
+            
+            return (
+                <div className="agent-node">
+                    <div className="agent-header">
+                        <span>{icon}</span>
+                        <strong>{agent.name}</span>
+                        <span className={`agent-status ${statusClass}`}>{agent.status.toUpperCase()}</span>
+                    </div>
+                    <div className="agent-activity">{agent.activity}</div>
+                    <div className="agent-tooltip" style={{fontSize: '12px', color: '#666', fontStyle: 'italic'}}>
+                        {agent.tooltip}
+                    </div>
+                </div>
+            );
+        };
+
+        // Main App Component
+        const App = () => {
+            return (
+                <div>
+                    <h2>Agent Workflow Visualization</h2>
+                    <div style={{display: 'flex', flexWrap: 'wrap'}}>
+                        {Object.keys(mockAgents).map(agentId => (
+                            <AgentNode key={agentId} agent={mockAgents[agentId]} />
+                        ))}
+                    </div>
+                    <div style={{marginTop: '20px'}}>
+                        <h3>Controls</h3>
+                        <button onclick="updateAgentStatus('debugger', 'idle')">Set Debugger to Idle</button>
+                        <button onclick="updateAgentStatus('feature_developer', 'executing')">Start Feature Development</button>
+                        <button onclick="updateAgentActivity('optimizer', 'Analyzing query performance...')">Update Optimizer Activity</button>
+                    </div>
+                </div>
+            );
+        };
+
+        // Update functions
+        window.updateAgentStatus = (agentId, status) => {
+            mockAgents[agentId].status = status;
+            root.render(<App />);
+        };
+
+        window.updateAgentActivity = (agentId, activity) => {
+            mockAgents[agentId].activity = activity;
+            root.render(<App />);
+        };
+
+        // Render the app
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>

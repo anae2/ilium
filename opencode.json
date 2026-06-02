@@ -1,0 +1,60 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": [
+    "oh-my-openagent",
+    "hermes-opencode-plugin"
+  ],
+  "provider": {
+    "nvidia": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://integrate.api.nvidia.com/v1",
+        "apiKey": "{env:NVIDIA_API_KEY}"
+      }
+    }
+  },
+  "model": "stepfun-ai/step-3.7-flash",
+  "agent": {
+    "hermes-integrator": {
+      "description": "Integrates Hermes Agent with Ilium through hermes-opencode-plugin",
+      "model": "stepfun-ai/step-3.7-flash",
+      "prompt": "You are the Hermes Integrator agent responsible for managing the integration between Hermes Agent and Ilium through the hermes-opencode-plugin. You coordinate task delegation between OMO agents and Hermes, ensuring Hermes can function as both an OMO agent and tool. Monitor the bridge functionality and optimize task routing between the systems.",
+      "tools": [
+        "read",
+        "write",
+        "edit",
+        "bash",
+        "glob",
+        "grep",
+        "question",
+        "task"
+      ]
+    },
+    "sisyphus-junior": {
+      "providerOptions": {
+        "openrouter": {
+          "apiKey": ""
+        }
+      },
+      "description": "Focused task executor. Same discipline, no delegation. (Sisyphus-Junior - OhMyOpenCode)",
+      "model": "owl-alpha"
+    }
+  },
+  "graphiti_memory": {
+    "backend": "kuzu",
+    "connection_parameters": {
+      "database_path": "./data/graphiti.db"
+    },
+    "auto_search": true,
+    "auto_store": true,
+    "sync_on_session_stop": true,
+    "search_depth": 3,
+    "consolidation_interval": 3600
+  },
+  "validation": {
+    "enabled": true,
+    "model": "nvidia/nvidia/nemotron-3-super-120b-a12b",
+    "trigger_threshold": "medium",
+    "human_in_loop": true
+  }
+}

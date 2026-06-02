@@ -1,0 +1,18 @@
+{
+  "name": "agui-event-bus",
+  "version": "1.0.0",
+  "description": "AG-UI Event Bus Service for Ilium PKA System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "cors": "^2.8.5"
+  },
+  "keywords": ["agui", "event-bus", "websocket", "sse"],
+  "author": "Ilium PKA System",
+  "license": "MIT"
+}

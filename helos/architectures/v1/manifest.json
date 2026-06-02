@@ -1,0 +1,24 @@
+{
+  "name": "v1",
+  "description": "Initial bootstrap architecture — monolithic kernel with tiered subsystems",
+  "created_at": "2026-05-26T11:00:00Z",
+  "components": {
+    "kernel": "sync",
+    "agents": "in-process",
+    "memory": "chromadb-4-tier",
+    "meta": "stub",
+    "knowledge": "file-based",
+    "helen": "in-memory",
+    "esoteric": "skyfield-integrated",
+    "lingua": "stub",
+    "reflection": "stub",
+    "ui": "bridge-pattern"
+  },
+  "design_decisions": [
+    "Hermes pip plugin over directory plugin for portability",
+    "CLI + plugin + library triple entry points",
+    "Real Obsidian vault with community plugins",
+    "Reuse Hermes LLM provider via PluginContext.llm",
+    "Watchdog + REST API dual obsidian bridge"
+  ]
+}

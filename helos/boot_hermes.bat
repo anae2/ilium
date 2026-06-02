@@ -1,0 +1,2 @@
+cd c:\helos
+hermes

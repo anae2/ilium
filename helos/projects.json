@@ -1,0 +1,72 @@
+﻿{
+  "version": "1.0",
+  "last_updated": "2026-05-27T08:10:00.401988+00:00",
+  "projects": {
+    "proj-c93e9484": {
+      "id": "proj-c93e9484",
+      "title": "Add test coverage for core modules",
+      "description": "Write tests for config, registry, obsidian, and base modules",
+      "phase": "planning",
+      "priority": "high",
+      "created_at": "2026-05-27T07:12:06.407324+00:00",
+      "updated_at": "2026-05-27T07:12:06.407324+00:00",
+      "completed_at": "",
+      "tags": [
+        "testing",
+        "core"
+      ],
+      "tasks": [],
+      "notes": [],
+      "git_branch": "helos/project-add-test-coverage-for-core-modules",
+      "agent_owner": "helos",
+      "vault_note_path": "C:\\Ilium\\helos\\vault\\Projects\\add-test-coverage-for-core-modules.md",
+      "helos_component": "kernel",
+      "gap_addressed": "",
+      "idea_id": ""
+    }
+  },
+  "ideas": {
+    "idea-46afa72b": {
+      "id": "idea-46afa72b",
+      "title": "Integrate task management (Linear, Todoist, or custom)",
+      "description": "Dedicated task management would complement the vault-based notes with structured, trackable action items.",
+      "rationale": "Integration gap: task management not implemented. This would significantly improve Helen's daily workflow.",
+      "priority": "critical",
+      "effort_estimate": "medium",
+      "helos_component": "ui",
+      "gap_addressed": "Missing integration: task management",
+      "suggested_by": "helos-ideas",
+      "created_at": "2026-05-27T08:10:00.394492+00:00",
+      "status": "pending",
+      "converted_to_project_id": ""
+    },
+    "idea-c142f5fb": {
+      "id": "idea-c142f5fb",
+      "title": "Build intelligent task scheduler",
+      "description": "Helen needs Helos to proactively suggest and schedule tasks based on her patterns, goals, and energy levels.",
+      "rationale": "Architecture gap: 'scheduling' not documented in System/Architecture.md. Research notes indicate this is needed.",
+      "priority": "critical",
+      "effort_estimate": "large",
+      "helos_component": "helen",
+      "gap_addressed": "Missing capability: scheduling",
+      "suggested_by": "helos-ideas",
+      "created_at": "2026-05-27T08:10:00.392509+00:00",
+      "status": "pending",
+      "converted_to_project_id": ""
+    },
+    "idea-58a14839": {
+      "id": "idea-58a14839",
+      "title": "Add tests for config",
+      "description": "No test file found for helos/kernel/config.py. Config management needs test coverage.",
+      "rationale": "Untested core modules risk regressions. Tests also serve as documentation for expected behavior.",
+      "priority": "high",
+      "effort_estimate": "small",
+      "helos_component": "kernel",
+      "gap_addressed": "No tests for config",
+      "suggested_by": "helos-ideas",
+      "created_at": "2026-05-27T08:10:00.394492+00:00",
+      "status": "pending",
+      "converted_to_project_id": ""
+    }
+  }
+}

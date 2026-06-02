@@ -1,0 +1,1517 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "type": "research",
+      "query": "personal knowledge management systems using AI and Obsidian integration for agent operating systems",
+      "summary": "No findings.",
+      "source_count": 0,
+      "created_at": "2026-05-26T10:12:04.186359+00:00",
+      "id": "research:personal knowledge management systems using AI and Obsidian :2026-05-26T10:12:04.186359+00:00"
+    },
+    {
+      "type": "research",
+      "query": "personal knowledge management systems using AI and Obsidian integration for agent operating systems: personalization & a",
+      "summary": "No findings.",
+      "source_count": 0,
+      "created_at": "2026-05-26T10:12:07.704654+00:00",
+      "id": "research:personal knowledge management systems using AI and Obsidian :2026-05-26T10:12:07.704654+00:00"
+    },
+    {
+      "type": "research",
+      "query": "personal knowledge management systems using AI and Obsidian integration for agent operating systems: learning & adaptati",
+      "summary": "No findings.",
+      "source_count": 0,
+      "created_at": "2026-05-26T10:12:12.378789+00:00",
+      "id": "research:personal knowledge management systems using AI and Obsidian :2026-05-26T10:12:12.378789+00:00"
+    },
+    {
+      "type": "research",
+      "query": "AI driven personalized knowledge management systems 2026",
+      "summary": "KM Trends 2026: AI-Driven Knowledge Management Systems - myNeutron Blog BETA Resources Use Cases About Pricing Sign In Register Now! Back to Blog December 3, 2025 KM Trends for 2026: The Future of Personalized Knowledge Management 11 min read Rubiya Naveed Share Knowledge Management used to be simpl AI-Driven Knowledge Management System Market Report 2026 Your browser is not supported. To avoid security issues and to comply with web standards, please upgrade to a modern browser. ABOUT US CONTACT",
+      "source_count": 5,
+      "created_at": "2026-05-26T10:53:41.995044+00:00",
+      "id": "research:AI driven personalized knowledge management systems 2026:2026-05-26T10:53:41.995044+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://myneutron.ai/blog/km-trends-for-2026-the-future-of-personalized-knowledge-management](https://myneutron.ai/blog/km-trends-for-2026-the-future-of-personalized-knowledge-management)",
+      "id": "source:28d204dd4fb2"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.researchandmarkets.com/reports/6103462/ai-driven-knowledge-management-system-market](https://www.researchandmarkets.com/reports/6103462/ai-driven-knowledge-management-system-market)",
+      "id": "source:f9f474d39157"
+    },
+    {
+      "type": "source",
+      "url": "- [https://knowmax.ai/blog/ai-knowledge-management-tools/](https://knowmax.ai/blog/ai-knowledge-management-tools/)",
+      "id": "source:6730ccce423b"
+    },
+    {
+      "type": "source",
+      "url": "- [https://nexasphere.io/blog/ai-personal-knowledge-management-system-2026](https://nexasphere.io/blog/ai-personal-knowledge-management-system-2026)",
+      "id": "source:9b0922527347"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.atlasworkspace.ai/blog/personal-knowledge-management](https://www.atlasworkspace.ai/blog/personal-knowledge-management)",
+      "id": "source:7d64608ba7e5"
+    },
+    {
+      "type": "research",
+      "query": "AI memory management systems agent memory architectures RAG episodic semantic 2026",
+      "summary": "State of AI Agent Memory 2026: Benchmarks, Architectures &amp; Production Gaps DEVELOPERS PRICING USECASES RESOURCES DOCS Star home_primary_get-started Home Start For Free DEVELOPERS PRICING USECASES RESOURCES DOCS home_primary_get-started Home Start For Free Blog Engineering Engineering State of AI [2512.13564] Memory in the Age of AI Agents Skip to main content Learn about arXiv becoming an independent nonprofit. We gratefully acknowledge support from the Simons Foundation, member institutions",
+      "source_count": 5,
+      "created_at": "2026-05-26T11:04:25.204248+00:00",
+      "id": "research:AI memory management systems agent memory architectures RAG :2026-05-26T11:04:25.204248+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://mem0.ai/blog/state-of-ai-agent-memory-2026](https://mem0.ai/blog/state-of-ai-agent-memory-2026)",
+      "id": "source:1fb020a8b637"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/abs/2512.13564](https://arxiv.org/abs/2512.13564)",
+      "id": "source:7a9a1e3bde5f"
+    },
+    {
+      "type": "source",
+      "url": "- [https://zylos.ai/research/2026-04-05-ai-agent-memory-architectures-persistent-knowledge](https://zylos.ai/research/2026-04-05-ai-agent-memory-architectures-persistent-knowledge)",
+      "id": "source:a5f209f4cac1"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.agentflow.academy/blog/memory-systems-ai-agents](https://www.agentflow.academy/blog/memory-systems-ai-agents)",
+      "id": "source:57c18e15f2f8"
+    },
+    {
+      "type": "source",
+      "url": "- [https://iterathon.tech/blog/ai-agent-memory-systems-implementation-guide-2026](https://iterathon.tech/blog/ai-agent-memory-systems-implementation-guide-2026)",
+      "id": "source:92ceac18999c"
+    },
+    {
+      "type": "research",
+      "query": "knowledge graph embeddings for personalized memory",
+      "summary": "[2309.12501] Knowledge Graph Embedding: An Overview Skip to main content Learn about arXiv becoming an independent nonprofit. We gratefully acknowledge support from the Simons Foundation, member institutions , and all contributors. Donate &gt; cs &gt; arXiv:2309.12501 Help | Advanced Search All fiel GitHub - getzep/graphiti: Build Real-Time Knowledge Graphs for AI Agents \u00b7 GitHub Skip to content Navigation Menu Toggle navigation Sign in Appearance settings Platform AI CODE CREATION GitHub Copilo",
+      "source_count": 5,
+      "created_at": "2026-05-26T11:06:48.519435+00:00",
+      "id": "research:knowledge graph embeddings for personalized memory:2026-05-26T11:06:48.519435+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/abs/2309.12501](https://arxiv.org/abs/2309.12501)",
+      "id": "source:7531d0afd074"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/getzep/graphiti](https://github.com/getzep/graphiti)",
+      "id": "source:05026bf98eb7"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.sciencedirect.com/science/article/pii/S0957417424005761](https://www.sciencedirect.com/science/article/pii/S0957417424005761)",
+      "id": "source:fbc5d5f182ff"
+    },
+    {
+      "type": "source",
+      "url": "- [https://neo4j.com/blog/developer/graphiti-knowledge-graph-memory/](https://neo4j.com/blog/developer/graphiti-knowledge-graph-memory/)",
+      "id": "source:a7377effd181"
+    },
+    {
+      "type": "source",
+      "url": "- [https://hal.science/hal-04101826/document](https://hal.science/hal-04101826/document)",
+      "id": "source:ebac84511b0b"
+    },
+    {
+      "type": "research",
+      "query": "memory augmented neural networks memory retrieval 2026",
+      "summary": "2026 RAG Trends &amp; Practical Implementation Guide | RadarAI Articles Deep-dive AI and builder content RadarAI Methodology China AI Topics AI Answers Entities Compare Best For Builders FAQ Home Updates GitHub Trends Skills \u4e2d\u6587 Home / Articles / 2026 RAG Trends &amp; Practical Implementation Guide 2 [2312.06141] Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications Skip to main content Learn about arXiv becoming an independent nonprofit. We gratefully acknowledge supp",
+      "source_count": 5,
+      "created_at": "2026-05-26T11:07:09.140292+00:00",
+      "id": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:09.140292+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://radarai.top/en/articles/2026-%E5%B9%B4-RAG-%E6%8A%80%E6%9C%AF%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95%E4%B8%8E%E8%90%BD%E5%9C%B0%E5%AE%9E%E8%B7%B5%E6%8C%87%E5%8D%97](https://radarai.top/en/articles/2026-%E5%B9%B4-RAG-%E6%8A%80%E6%9C%AF%E6%9C%80%E6%96%B0%E8%BF%9B%E5%B1%95%E4%B8%8E%E8%90%BD%E5%9C%B0%E5%AE%9E%E8%B7%B5%E6%8C%87%E5%8D%97)",
+      "id": "source:d2560be98e36"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/abs/2312.06141](https://arxiv.org/abs/2312.06141)",
+      "id": "source:4c29fe77a9f9"
+    },
+    {
+      "type": "source",
+      "url": "- [https://openreview.net/pdf?id=U51WxL382H](https://openreview.net/pdf?id=U51WxL382H)",
+      "id": "source:63cae3c78f76"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.biorxiv.org/content/10.64898/2026.05.05.723022v1.full.pdf](https://www.biorxiv.org/content/10.64898/2026.05.05.723022v1.full.pdf)",
+      "id": "source:ec01fcafcbc0"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.emergentmind.com/topics/memory-augmented-architectures](https://www.emergentmind.com/topics/memory-augmented-architectures)",
+      "id": "source:a6b139b5998d"
+    },
+    {
+      "type": "research",
+      "query": "memory augmented neural networks memory retrieval 2026",
+      "summary": "Memory-Augmented Neural Network: FutureAGI Guide (2026) Platform 1 SIMULATIONS Test at scale Simulations Scenarios Synthetic Data Generation 2 AGENTS Iterate and refine Datasets Agent IDE Experiments 3 EVALUATE Catch issues Error Feed Evaluate Protect 4 OPTIMIZE Improve with data AI Optimization 5 M GitHub - IAAR-Shanghai/Awesome-AI-Memory: Awesome AI Memory | LLM Memory | A curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and memory-nativ",
+      "source_count": 2,
+      "created_at": "2026-05-26T11:07:36.662629+00:00",
+      "id": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:36.662629+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://futureagi.com/glossary/memory-augmented-neural-network/](https://futureagi.com/glossary/memory-augmented-neural-network/)",
+      "id": "source:3a3c0059e6c7"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/IAAR-Shanghai/Awesome-AI-Memory](https://github.com/IAAR-Shanghai/Awesome-AI-Memory)",
+      "id": "source:e57d03373cd8"
+    },
+    {
+      "type": "research",
+      "query": "memory augmented neural networks memory retrieval 2026",
+      "summary": "2026 RAG Trends &amp; Practical Implementation Guide | RadarAI Articles Deep-dive AI and builder content RadarAI Methodology China AI Topics AI Answers Entities Compare Best For Builders FAQ Home Updates GitHub Trends Skills \u4e2d\u6587 Home / Articles / 2026 RAG Trends &amp; Practical Implementation Guide 2 [2312.06141] Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications Skip to main content Learn about arXiv becoming an independent nonprofit. We gratefully acknowledge supp",
+      "source_count": 5,
+      "created_at": "2026-05-26T11:07:54.842652+00:00",
+      "id": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:54.842652+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.programming-helper.com/tech/ai-memory-stateful-agentic-systems-2026](https://www.programming-helper.com/tech/ai-memory-stateful-agentic-systems-2026)",
+      "id": "source:6094cc927124"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.semanticscholar.org/paper/Survey-on-Memory-Augmented-Neural-Networks%3A-to-AI-Khosla-Zhu/9886220589ecbab14736a56655a1ae75f4d84da4](https://www.semanticscholar.org/paper/Survey-on-Memory-Augmented-Neural-Networks%3A-to-AI-Khosla-Zhu/9886220589ecbab14736a56655a1ae75f4d84da4)",
+      "id": "source:7fcc93a8350b"
+    },
+    {
+      "type": "research",
+      "query": "long term memory for AI agents retrieval augmented generation",
+      "summary": "[2512.13564] Memory in the Age of AI Agents Skip to main content Learn about arXiv becoming an independent nonprofit. We gratefully acknowledge support from the Simons Foundation, member institutions , and all contributors. Donate &gt; cs &gt; arXiv:2512.13564 Help | Advanced Search All fields Title Demystifying AI Agent Memory: Long-Term Retention Strategies Pricing Careers Blog Docs Sign in Get started free Book a demo Pricing Careers Blog Docs Sign in Get started free Book a demo Guides Demys",
+      "source_count": 5,
+      "created_at": "2026-05-26T11:08:02.183936+00:00",
+      "id": "research:long term memory for AI agents retrieval augmented generatio:2026-05-26T11:08:02.183936+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.getmaxim.ai/articles/demystifying-ai-agent-memory-long-term-retention-strategies/](https://www.getmaxim.ai/articles/demystifying-ai-agent-memory-long-term-retention-strategies/)",
+      "id": "source:f929d77a3dfc"
+    },
+    {
+      "type": "source",
+      "url": "- [https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-ltm-rag.html](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory-ltm-rag.html)",
+      "id": "source:f3bdc813f116"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/Shichun-Liu/Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List)",
+      "id": "source:675c86cc994a"
+    },
+    {
+      "type": "source",
+      "url": "- [https://aiagentmemory.org/articles/helping-ai-have-long-memory/](https://aiagentmemory.org/articles/helping-ai-have-long-memory/)",
+      "id": "source:3f9c972fb3ab"
+    },
+    {
+      "type": "research",
+      "query": "quantum computing applications",
+      "summary": "11 Quantum Computing Applications &amp; Examples to Know | Built In Companies Jobs Articles Can't find your company? Create a company profile. View All Jobs Join Log In For Employers Hardware 11 Quantum Computing Applications and Examples Far from commercially scalable \u2014 but more than mere fantasy \u2014 Quantum computing - Wikipedia Jump to content Main menu Main menu move to sidebar hide Navigation Main page Contents Current events Random article About Wikipedia Contact us Contribute Help Learn to ",
+      "source_count": 5,
+      "created_at": "2026-05-26T12:09:07.304128+00:00",
+      "id": "research:quantum computing applications:2026-05-26T12:09:07.304128+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://builtin.com/hardware/quantum-computing-applications](https://builtin.com/hardware/quantum-computing-applications)",
+      "id": "source:1bfac191939b"
+    },
+    {
+      "type": "source",
+      "url": "- [https://en.wikipedia.org/wiki/Quantum_computing](https://en.wikipedia.org/wiki/Quantum_computing)",
+      "id": "source:8a65f74ff5ca"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.forbes.com/councils/forbestechcouncil/2025/06/09/20-real-world-applications-of-quantum-computing-to-watch/](https://www.forbes.com/councils/forbestechcouncil/2025/06/09/20-real-world-applications-of-quantum-computing-to-watch/)",
+      "id": "source:da008da05637"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.frontiersin.org/journals/quantum-science-and-technology/articles/10.3389/frqst.2025.1723319/full](https://www.frontiersin.org/journals/quantum-science-and-technology/articles/10.3389/frqst.2025.1723319/full)",
+      "id": "source:a80d4f75548b"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.nist.gov/quantum-information-science/quantum-computing-explained](https://www.nist.gov/quantum-information-science/quantum-computing-explained)",
+      "id": "source:9a6a23d80396"
+    },
+    {
+      "type": "research",
+      "query": "renewable energy storage technologies",
+      "summary": "Renewable Energy Storage: Complete Guide To Technologies &amp; Future 2025 Skip to content Save 35% or more on your solar system. $0 Down &amp; Day-1 Savings \u2192 (619) 743 9193 Residential Residential Learn how our custom solar solutions can lower your energy bills, increase your home&#8217;s value, a Current technologies development for renewable energy storage: a review | Energy Systems | Springer Nature Link Skip to main content Advertisement Log in Menu Find a journal Publish with us Track you",
+      "source_count": 5,
+      "created_at": "2026-05-26T12:16:40.697105+00:00",
+      "id": "research:renewable energy storage technologies:2026-05-26T12:16:40.697105+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://solartechonline.com/blog/renewable-energy-storage-guide/](https://solartechonline.com/blog/renewable-energy-storage-guide/)",
+      "id": "source:f89a64608bc8"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.sciencedirect.com/science/article/pii/S2211467X24001895](https://www.sciencedirect.com/science/article/pii/S2211467X24001895)",
+      "id": "source:bf03b99331a6"
+    },
+    {
+      "type": "source",
+      "url": "- [https://link.springer.com/article/10.1007/s12667-025-00766-z](https://link.springer.com/article/10.1007/s12667-025-00766-z)",
+      "id": "source:76dbd9ee84b2"
+    },
+    {
+      "type": "source",
+      "url": "- [https://renewablesenergysources.com/energy-storage-technologies-a-comparative-overview/](https://renewablesenergysources.com/energy-storage-technologies-a-comparative-overview/)",
+      "id": "source:31f0b4132ccb"
+    },
+    {
+      "type": "source",
+      "url": "- [https://energy.mit.edu/research/future-of-energy-storage/](https://energy.mit.edu/research/future-of-energy-storage/)",
+      "id": "source:9b11fe0fbc36"
+    },
+    {
+      "type": "research",
+      "query": "best practices, design patterns, and current state of microservices architecture for e-commerce",
+      "summary": "Microservices Design Patterns - GeeksforGeeks Courses Tutorials Interview Prep System Design Tutorial HLD LLD Functional and Non Functional Life Cycle Design Patterns UML Diagrams System Design Interview Guide Scalability Databases DSA Software Engineering Microservices Design Patterns Last Updated Design Patterns for Microservices | IBM What are microservices design patterns? Published 08 September 2025 By Stephanie Susnjara and Ian Smalley What are microservices design patterns? Microservices ",
+      "source_count": 5,
+      "created_at": "2026-05-26T12:33:03.128981+00:00",
+      "id": "research:best practices, design patterns, and current state of micros:2026-05-26T12:33:03.128981+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.geeksforgeeks.org/system-design/microservices-design-patterns/](https://www.geeksforgeeks.org/system-design/microservices-design-patterns/)",
+      "id": "source:e4433aa316de"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.ibm.com/think/topics/microservices-design-patterns](https://www.ibm.com/think/topics/microservices-design-patterns)",
+      "id": "source:2d00a444b5b9"
+    },
+    {
+      "type": "source",
+      "url": "- [https://myappapi.com/blog/microservices-architecture-best-practices](https://myappapi.com/blog/microservices-architecture-best-practices)",
+      "id": "source:522c468e5b64"
+    },
+    {
+      "type": "source",
+      "url": "- [https://ijcrt.org/papers/IJCRT25A4966.pdf](https://ijcrt.org/papers/IJCRT25A4966.pdf)",
+      "id": "source:b9295380f70c"
+    },
+    {
+      "type": "source",
+      "url": "- [https://link.springer.com/book/10.1007/979-8-8688-1606-2](https://link.springer.com/book/10.1007/979-8-8688-1606-2)",
+      "id": "source:094eba5fc443"
+    },
+    {
+      "type": "research",
+      "query": "best practices, design patterns, and current state of microservices architecture for e-commerce",
+      "summary": "Microservices Design Patterns - GeeksforGeeks Courses Tutorials Interview Prep System Design Tutorial HLD LLD Functional and Non Functional Life Cycle Design Patterns UML Diagrams System Design Interview Guide Scalability Databases DSA Software Engineering Microservices Design Patterns Last Updated Design Patterns for Microservices | IBM What are microservices design patterns? Published 08 September 2025 By Stephanie Susnjara and Ian Smalley What are microservices design patterns? Microservices ",
+      "source_count": 5,
+      "created_at": "2026-05-26T12:34:08.263006+00:00",
+      "id": "research:best practices, design patterns, and current state of micros:2026-05-26T12:34:08.263006+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.ijsdr.org/papers/IJSDR2501128.pdf](https://www.ijsdr.org/papers/IJSDR2501128.pdf)",
+      "id": "source:57fa954519f4"
+    },
+    {
+      "type": "research",
+      "query": "best practices, design patterns, and current state of event-driven architecture for real-time analytics",
+      "summary": "Best practices for implementing event-driven architectures in your organization | AWS Architecture Blog Skip to Main Content Filter: All English Contact us AWS Marketplace Support My account Search Filter: All Sign in to console Create account AWS Blogs Home Blogs Editions AWS Architecture Blog Best Event-Driven Architecture: A Pragmatic Guide to Design and Implementation - Glen Thomas Skip to primary navigation Skip to content Skip to footer Glen Thomas Tech blog Latest Platform Engineering Sof",
+      "source_count": 5,
+      "created_at": "2026-05-26T12:35:40.793434+00:00",
+      "id": "research:best practices, design patterns, and current state of event-:2026-05-26T12:35:40.793434+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://aws.amazon.com/blogs/architecture/best-practices-for-implementing-event-driven-architectures-in-your-organization/](https://aws.amazon.com/blogs/architecture/best-practices-for-implementing-event-driven-architectures-in-your-organization/)",
+      "id": "source:12f8def44674"
+    },
+    {
+      "type": "source",
+      "url": "- [https://blog.glen-thomas.com/architecture/2025/07/20/event-driven-architecture-a-pragmatic-guide-to-design-and-implementation.html](https://blog.glen-thomas.com/architecture/2025/07/20/event-driven-architecture-a-pragmatic-guide-to-design-and-implementation.html)",
+      "id": "source:fc474eba7a05"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.miguelvieiradev.com/en/blog/event-driven-architecture-best-practices](https://www.miguelvieiradev.com/en/blog/event-driven-architecture-best-practices)",
+      "id": "source:d9d13ceb4a6e"
+    },
+    {
+      "type": "source",
+      "url": "- [https://medium.com/@vithus24082000/event-driven-architecture-a-practical-guide-with-patterns-pitfalls-and-a-field-tested-5555527288cc](https://medium.com/@vithus24082000/event-driven-architecture-a-practical-guide-with-patterns-pitfalls-and-a-field-tested-5555527288cc)",
+      "id": "source:bed6a92bacee"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.growin.com/blog/event-driven-architecture-scale-systems-2025/](https://www.growin.com/blog/event-driven-architecture-scale-systems-2025/)",
+      "id": "source:f2ee55a9b4f4"
+    },
+    {
+      "type": "research",
+      "query": "distributed system coherence patterns 2025 2026 eventual consistency microservices",
+      "summary": "Data Consistency Models in Distributed Systems | Andrew Odendaal Skip to content Andrew Odendaal Search articles... \u2318 K Home Articles Tags About GitHub All Recent Popular Tags Start typing to search articles... \u2191 \u2193 Navigate Enter Select Esc Close Home Articles Data Consistency Models in Distributed Top Consistency Models in Distributed System Design: Strong, Weak, and Eventual Agree & Join LinkedIn By clicking Continue to join or sign in, you agree to LinkedIn\u2019s User Agreement , Privacy Policy ,",
+      "source_count": 5,
+      "created_at": "2026-05-27T08:40:59.642476+00:00",
+      "id": "research:distributed system coherence patterns 2025 2026 eventual con:2026-05-27T08:40:59.642476+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://andrewodendaal.com/data-consistency-distributed-systems/](https://andrewodendaal.com/data-consistency-distributed-systems/)",
+      "id": "source:efc07a0d2a3e"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.linkedin.com/pulse/top-consistency-models-distributed-system-design-strong-akshay-kumar-gnslc](https://www.linkedin.com/pulse/top-consistency-models-distributed-system-design-strong-akshay-kumar-gnslc)",
+      "id": "source:0a8d5254d2e0"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.developers.dev/tech-talk/the-pragmatic-guide-to-data-consistency-in-microservices-strong-vs-eventual-for-enterprise-scale.html](https://www.developers.dev/tech-talk/the-pragmatic-guide-to-data-consistency-in-microservices-strong-vs-eventual-for-enterprise-scale.html)",
+      "id": "source:21c2015b2ce7"
+    },
+    {
+      "type": "source",
+      "url": "- [https://softwaresystemdesign.com/high-level-design/consistency-patterns/](https://softwaresystemdesign.com/high-level-design/consistency-patterns/)",
+      "id": "source:8fbb55825b88"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.geeksforgeeks.org/system-design/what-is-eventual-consistency-between-microservices/](https://www.geeksforgeeks.org/system-design/what-is-eventual-consistency-between-microservices/)",
+      "id": "source:66593c6bf277"
+    },
+    {
+      "type": "research",
+      "query": "fault tolerance patterns AI agent systems redundancy failover 2025 2026",
+      "summary": "Build resilient generative AI agents | AWS Architecture Blog Skip to Main Content Filter: All English Contact us AWS Marketplace Support My account Search Filter: All Sign in to console Create account AWS Blogs Home Blogs Editions AWS Architecture Blog Build resilient generative AI agents by Yiwen Z Fault Tolerance in Multi-Agent Systems: Building Resilient Automation \u2014 Agentplace Pricing Workspace Home / Blog / Fault Tolerance in Multi-Agent Systems: Building Resilient Automation Agent Fault To",
+      "source_count": 5,
+      "created_at": "2026-05-27T08:41:12.707800+00:00",
+      "id": "research:fault tolerance patterns AI agent systems redundancy failove:2026-05-27T08:41:12.707800+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://aws.amazon.com/blogs/architecture/build-resilient-generative-ai-agents/](https://aws.amazon.com/blogs/architecture/build-resilient-generative-ai-agents/)",
+      "id": "source:0b6491c0be64"
+    },
+    {
+      "type": "source",
+      "url": "- [https://agentplace.io/blog/fault-tolerance-in-multi-agent-systems-building-resilient-automation](https://agentplace.io/blog/fault-tolerance-in-multi-agent-systems-building-resilient-automation)",
+      "id": "source:384bb0d9c97d"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.researchgate.net/publication/399564250_Fault_Tolerance_and_Recovery_Strategies_for_LLM_Agents_in_Distributed_Systems](https://www.researchgate.net/publication/399564250_Fault_Tolerance_and_Recovery_Strategies_for_LLM_Agents_in_Distributed_Systems)",
+      "id": "source:682dc29439cb"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/abs/2511.10400](https://arxiv.org/abs/2511.10400)",
+      "id": "source:c196981a0db8"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.aice.ai/building-resilient-ai-models-with-fault-tolerant-data-systems/](https://www.aice.ai/building-resilient-ai-models-with-fault-tolerant-data-systems/)",
+      "id": "source:f5c8bdd55537"
+    },
+    {
+      "type": "research",
+      "query": "agent context engineering harness design patterns 2026",
+      "summary": "Agent Engineering: Harness Patterns, IMPACT Framework &amp; Coding Agent Architecture (2026) Morph Models General Coding Models Fast general models for the primary agent loop. Model Pricing Usage-based, per 1M tokens. No per-seat fees. OpenAI-Compatible API Drop-in at api.morphllm.com. Specialized A The Complete Guide to Agent Harness: What It Is and Why It Matters Skip to content Harness Engineering Menu Menu Newsletter Knowledge Graph About Kai Renner Contact &#038; Consulting The Complete Gui",
+      "source_count": 5,
+      "created_at": "2026-05-27T10:42:07.952448+00:00",
+      "id": "research:agent context engineering harness design patterns 2026:2026-05-27T10:42:07.952448+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.morphllm.com/agent-engineering](https://www.morphllm.com/agent-engineering)",
+      "id": "source:286e88b5fedc"
+    },
+    {
+      "type": "source",
+      "url": "- [https://harness-engineering.ai/blog/agent-harness-complete-guide/](https://harness-engineering.ai/blog/agent-harness-complete-guide/)",
+      "id": "source:33eea85a1fd2"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.anthropic.com/engineering/harness-design-long-running-apps](https://www.anthropic.com/engineering/harness-design-long-running-apps)",
+      "id": "source:33f1587da666"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering)",
+      "id": "source:d277363ee339"
+    },
+    {
+      "type": "source",
+      "url": "- [https://zylos.ai/en/research/2026-03-31-agent-harness-design-patterns](https://zylos.ai/en/research/2026-03-31-agent-harness-design-patterns)",
+      "id": "source:52fa9ec56896"
+    },
+    {
+      "type": "research",
+      "query": "multi-agent orchestration coordination patterns frameworks 2026",
+      "summary": "Multi-Agent Systems &amp; AI Orchestration Guide 2026 linking to a .pdf fires ViewContent. Useful for AI-agent / case-study PDFs already linked from blog and /services pages. ============================================================== --> --> NEW YEAR, NEW GOALS: Kickstart your SaaS development j AI Agent Orchestration for Developers: The Complete 2026 Guide to Building Multi-Agent Systems - Fungies.io &times; Search Features Subscriptions Customer Portal Checkout Digital Products Website Bui",
+      "source_count": 5,
+      "created_at": "2026-05-27T10:42:27.494770+00:00",
+      "id": "research:multi-agent orchestration coordination patterns frameworks 2:2026-05-27T10:42:27.494770+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.codebridge.tech/articles/mastering-multi-agent-orchestration-coordination-is-the-new-scale-frontier](https://www.codebridge.tech/articles/mastering-multi-agent-orchestration-coordination-is-the-new-scale-frontier)",
+      "id": "source:65398cac2fec"
+    },
+    {
+      "type": "source",
+      "url": "- [https://fungies.io/ai-agent-orchestration-developers-guide-2026/](https://fungies.io/ai-agent-orchestration-developers-guide-2026/)",
+      "id": "source:d25f66e9712e"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/html/2601.13671v1](https://arxiv.org/html/2601.13671v1)",
+      "id": "source:a2ba3294f5c4"
+    },
+    {
+      "type": "source",
+      "url": "- [https://fast.io/resources/multi-agent-orchestration-patterns/](https://fast.io/resources/multi-agent-orchestration-patterns/)",
+      "id": "source:0629f6f02c5b"
+    },
+    {
+      "type": "source",
+      "url": "- [https://presenc.ai/research/multi-agent-orchestration-frameworks-2026](https://presenc.ai/research/multi-agent-orchestration-frameworks-2026)",
+      "id": "source:27127d5a6476"
+    },
+    {
+      "type": "research",
+      "query": "self-improving AI agents recursive self-improvement autonomous learning 2026",
+      "summary": "--> Raven.config('https://6b64f5cc8af542cbb920e0238864390a@sentry.io/147999').install(); Recursive Self-Improvement Edges Closer In AI Labs - IEEE Spectrum IEEE.org IEEE Xplore Digital Library IEEE Standards More Sites Sign In Join IEEE AI Is Starting to Build Better AI Share FOR THE TECHNOLOGY INSI HyperAgents \u2014 Self-Improving AI Agents | Meta Hyper Agents Architecture Domains Taxonomy Safety GitHub Meta Research &middot; arXiv:2603.19461 &middot; March 2026 HyperAgents: Self-Referential Self-I",
+      "source_count": 5,
+      "created_at": "2026-05-27T10:42:43.924008+00:00",
+      "id": "research:self-improving AI agents recursive self-improvement autonomo:2026-05-27T10:42:43.924008+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://spectrum.ieee.org/recursive-self-improvement](https://spectrum.ieee.org/recursive-self-improvement)",
+      "id": "source:fd27204a4121"
+    },
+    {
+      "type": "source",
+      "url": "- [https://hyperagents.agency/](https://hyperagents.agency/)",
+      "id": "source:9c0cb87a8e11"
+    },
+    {
+      "type": "source",
+      "url": "- [https://iclr.cc/virtual/2026/workshop/10000796](https://iclr.cc/virtual/2026/workshop/10000796)",
+      "id": "source:5d16234c3673"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/html/2512.02731v1](https://arxiv.org/html/2512.02731v1)",
+      "id": "source:9e2ea7cd9e1c"
+    },
+    {
+      "type": "source",
+      "url": "- [https://playtechtrend.com/self-improving-ai/](https://playtechtrend.com/self-improving-ai/)",
+      "id": "source:1d9b8b407623"
+    },
+    {
+      "type": "research",
+      "query": "LLM context window optimization compaction summarization 2026",
+      "summary": "Context Compression for LLMs: 7 Methods Compared with Benchmarks (2026) | Morph Morph Models General Coding Models Fast general models for the primary agent loop. Model Pricing Usage-based, per 1M tokens. No per-seat fees. OpenAI-Compatible API Drop-in at api.morphllm.com. Specialized APIs Morph War [2605.23296] Parallel Context Compaction for Long-Horizon LLM Agent Serving Skip to main content Learn about arXiv becoming an independent nonprofit. We gratefully acknowledge support from the Simons",
+      "source_count": 5,
+      "created_at": "2026-05-27T10:43:45.875287+00:00",
+      "id": "research:LLM context window optimization compaction summarization 202:2026-05-27T10:43:45.875287+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.morphllm.com/context-compression](https://www.morphllm.com/context-compression)",
+      "id": "source:a4d0a9916ff3"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/abs/2605.23296](https://arxiv.org/abs/2605.23296)",
+      "id": "source:4a370017b831"
+    },
+    {
+      "type": "source",
+      "url": "- [https://zylos.ai/research/2026-01-19-llm-context-management](https://zylos.ai/research/2026-01-19-llm-context-management)",
+      "id": "source:033eb0d03561"
+    },
+    {
+      "type": "source",
+      "url": "- [https://openreview.net/forum?id=7JbSwX6bNL](https://openreview.net/forum?id=7JbSwX6bNL)",
+      "id": "source:87812c9e1870"
+    },
+    {
+      "type": "source",
+      "url": "- [https://blog.logrocket.com/llm-context-problem-strategies-2026/](https://blog.logrocket.com/llm-context-problem-strategies-2026/)",
+      "id": "source:4a9227ebb073"
+    },
+    {
+      "type": "research",
+      "query": "knowledge graph embeddings agents retrieval augmented generation 2026",
+      "summary": "Research on the construction and application of retrieval enhanced generation (RAG) model based on knowledge graph | Scientific Reports Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend yo [2509.01238] Towards Open-World Retrieval-Augmented Generation on Knowledge Graph: A Multi-Agent Collaboration Framework Skip to main content Learn about arXiv becoming an independent nonprofit. We g",
+      "source_count": 5,
+      "created_at": "2026-05-27T10:44:06.988293+00:00",
+      "id": "research:knowledge graph embeddings agents retrieval augmented genera:2026-05-27T10:44:06.988293+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.nature.com/articles/s41598-025-21222-z](https://www.nature.com/articles/s41598-025-21222-z)",
+      "id": "source:d7d7e695e3be"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.sciencedirect.com/science/article/pii/S1574013726000341](https://www.sciencedirect.com/science/article/pii/S1574013726000341)",
+      "id": "source:8284ee7e720a"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/abs/2509.01238](https://arxiv.org/abs/2509.01238)",
+      "id": "source:09718c7ac745"
+    },
+    {
+      "type": "source",
+      "url": "- [https://medium.com/@senpubali7/building-ai-agents-with-knowledge-graphs-vs-retrieval-augmented-generation-a2730ec1915a](https://medium.com/@senpubali7/building-ai-agents-with-knowledge-graphs-vs-retrieval-augmented-generation-a2730ec1915a)",
+      "id": "source:4920c03ca977"
+    },
+    {
+      "type": "source",
+      "url": "- [https://aclanthology.org/2025.naacl-long.449/](https://aclanthology.org/2025.naacl-long.449/)",
+      "id": "source:31c58183e746"
+    },
+    {
+      "type": "research",
+      "query": "Ilium Search API feature design and implementation",
+      "summary": "No findings.",
+      "source_count": 0,
+      "created_at": "2026-05-28T02:44:17.725061+00:00",
+      "id": "research:Ilium Search API feature design and implementation:2026-05-28T02:44:17.725061+00:00"
+    },
+    {
+      "type": "research",
+      "query": "Ilium Real-time Vault Watcher design and implementation",
+      "summary": "GitHub - thalesgroup-cert/Watcher: Watcher - Open Source AI-powered Cyber Threat Intelligence &amp; Hunting Platform. Developed with Django &amp; React JS. \u00b7 GitHub Skip to content Navigation Menu Toggle navigation Sign in Appearance settings Platform AI CODE CREATION GitHub Copilot Write better cod Get Started | Ilum - Modular Data Lakehouse on Kubernetes | Documentation Skip to main content Documentation API Get Started Roadmap Changelog Blog What is Ilum? Architecture Overview Get Started CLI",
+      "source_count": 5,
+      "created_at": "2026-05-28T02:46:09.083503+00:00",
+      "id": "research:Ilium Real-time Vault Watcher design and implementation:2026-05-28T02:46:09.083503+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/thalesgroup-cert/Watcher](https://github.com/thalesgroup-cert/Watcher)",
+      "id": "source:132da1d41132"
+    },
+    {
+      "type": "source",
+      "url": "- [https://ilum.cloud/docs/get_started/](https://ilum.cloud/docs/get_started/)",
+      "id": "source:9b2be4be129d"
+    },
+    {
+      "type": "source",
+      "url": "- [https://d2cn2jw7bw0rn4.cloudfront.net/Vault-Solution-Design-Guide.pdf](https://d2cn2jw7bw0rn4.cloudfront.net/Vault-Solution-Design-Guide.pdf)",
+      "id": "source:36a5d884a27e"
+    },
+    {
+      "type": "source",
+      "url": "- [https://intuitionlabs.ai/pdfs/veeva-vault-platform-architecture-and-development-overview.pdf](https://intuitionlabs.ai/pdfs/veeva-vault-platform-architecture-and-development-overview.pdf)",
+      "id": "source:e422813f31a2"
+    },
+    {
+      "type": "source",
+      "url": "- [https://docs.saviyntcloud.com/](https://docs.saviyntcloud.com/)",
+      "id": "source:1e7123ebe08b"
+    },
+    {
+      "type": "research",
+      "query": "Ilium Context Compression Engine design",
+      "summary": "GitHub - Context-Engine-AI/Context-Engine: Context-Engine MCP - Agentic Context Compression Suite \u00b7 GitHub Skip to content Navigation Menu Toggle navigation Sign in Appearance settings Platform AI CODE CREATION GitHub Copilot Write better code with AI GitHub Spark Build and deploy intelligent apps G A Survey of Context Engineering for Large Language Models 1 Introduction 2 Related Work Foundational Components System Implementation Evaluation Our Contribution 3 Why Context Engineering? 3.1 Defini",
+      "source_count": 5,
+      "created_at": "2026-05-28T02:47:01.403518+00:00",
+      "id": "research:Ilium Context Compression Engine design:2026-05-28T02:47:01.403518+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/Context-Engine-AI/Context-Engine](https://github.com/Context-Engine-AI/Context-Engine)",
+      "id": "source:547475a52c45"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/html/2507.13334v1](https://arxiv.org/html/2507.13334v1)",
+      "id": "source:3b710e4d1729"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.langchain.com/blog/context-engineering-for-agents](https://www.langchain.com/blog/context-engineering-for-agents)",
+      "id": "source:25f892a158e7"
+    },
+    {
+      "type": "source",
+      "url": "- [https://puiching-memory.github.io/TAAC_2026/papers/deepseek-v4/](https://puiching-memory.github.io/TAAC_2026/papers/deepseek-v4/)",
+      "id": "source:be64040c0584"
+    },
+    {
+      "type": "source",
+      "url": "- [https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus)",
+      "id": "source:1cb01faeb7cd"
+    },
+    {
+      "type": "research",
+      "query": "AI Personal Assistant Design 2026",
+      "summary": "12 AI Personal Assistants That Actually Do the Work (2026 Rankings) Carly Formerly CalBot Home Blog Agents How To AI News Comparisons Guides Free Tools Free Group Scheduling Free Booking Page Carly MCP Free Email to Calendar Invite Free Calendar Sync Time Zone Meeting Planner Pomodoro Timer View all The Best AI Personal Assistants of 2026 | Mastra Blog Open main menu Product Resources Pricing Customers Docs Open Source Platform For Any Agent Framework TS first agentic framework Observability Met",
+      "source_count": 5,
+      "created_at": "2026-05-28T07:07:23.164840+00:00",
+      "id": "research:AI Personal Assistant Design 2026:2026-05-28T07:07:23.164840+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.usecarly.com/blog/best-ai-personal-assistants/](https://www.usecarly.com/blog/best-ai-personal-assistants/)",
+      "id": "source:8a25d98879e2"
+    },
+    {
+      "type": "source",
+      "url": "- [https://mastra.ai/blog/best-personal-ai-assistants-in-2026](https://mastra.ai/blog/best-personal-ai-assistants-in-2026)",
+      "id": "source:40d7af9fa16b"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.vellum.ai/blog/best-personal-ai-assistants-2026](https://www.vellum.ai/blog/best-personal-ai-assistants-2026)",
+      "id": "source:ee8014887130"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.dume.ai/blog/10-ai-personal-assistants-youll-need-in-2026](https://www.dume.ai/blog/10-ai-personal-assistants-youll-need-in-2026)",
+      "id": "source:9d99325a2e45"
+    },
+    {
+      "type": "source",
+      "url": "- [https://dupple.com/learn/best-ai-personal-assistant](https://dupple.com/learn/best-ai-personal-assistant)",
+      "id": "source:c75d412b7e6e"
+    },
+    {
+      "type": "research",
+      "query": "Explore personalization & adaptation for AI assistants",
+      "summary": "AI Assistant Personalization Home Topics AI Assistant AI Assistant Personalization AI Assistant AI Assistant AI Assistant Personalization Explore diverse perspectives on AI Assistant with structured content covering tools, applications, trends, and strategies for various industries and use cases. 20 [2506.09902] PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants Skip to main content Learn about arXiv becoming an independent nonprofit. We gratefully acknowledg",
+      "source_count": 5,
+      "created_at": "2026-05-28T08:17:38.261646+00:00",
+      "id": "research:Explore personalization & adaptation for AI assistants:2026-05-28T08:17:38.261646+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.meegle.com/en_us/topics/ai-assistant/ai-assistant-personalization](https://www.meegle.com/en_us/topics/ai-assistant/ai-assistant-personalization)",
+      "id": "source:237e50cbde46"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/abs/2506.09902](https://arxiv.org/abs/2506.09902)",
+      "id": "source:729225cb3303"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.botlib.ai/personalize-user-experiences-ai-assistants/](https://www.botlib.ai/personalize-user-experiences-ai-assistants/)",
+      "id": "source:4095803d3f21"
+    },
+    {
+      "type": "source",
+      "url": "- [https://link.springer.com/chapter/10.1007/978-3-031-61375-3_7](https://link.springer.com/chapter/10.1007/978-3-031-61375-3_7)",
+      "id": "source:1ec753ea8442"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.cdt.org/wp-content/uploads/2025/05/CDT-AI-Personalization-Brief-May-2025.pdf](https://www.cdt.org/wp-content/uploads/2025/05/CDT-AI-Personalization-Brief-May-2025.pdf)",
+      "id": "source:f5fc968a7165"
+    },
+    {
+      "type": "research",
+      "query": "Prototype a context compression engine for AI assistants",
+      "summary": "GitHub - Context-Engine-AI/Context-Engine: Context-Engine MCP - Agentic Context Compression Suite \u00b7 GitHub Skip to content Navigation Menu Toggle navigation Sign in Appearance settings Platform AI CODE CREATION GitHub Copilot Write better code with AI GitHub Spark Build and deploy intelligent apps G Context Compression and Persistent Memory Design for Terminal AI Assistants - DEV Community Skip to content Navigation menu Search Powered by Algolia Search Log in Create account DEV Community Close ",
+      "source_count": 5,
+      "created_at": "2026-05-28T08:18:03.835886+00:00",
+      "id": "research:Prototype a context compression engine for AI assistants:2026-05-28T08:18:03.835886+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://dev.to/lxfu1/context-compression-and-persistent-memory-design-for-terminal-ai-assistants-2j19](https://dev.to/lxfu1/context-compression-and-persistent-memory-design-for-terminal-ai-assistants-2j19)",
+      "id": "source:db1dfb829c87"
+    },
+    {
+      "type": "source",
+      "url": "- [https://microsoft.github.io/ai-agents-for-beginners/12-context-engineering/](https://microsoft.github.io/ai-agents-for-beginners/12-context-engineering/)",
+      "id": "source:0471e3466cf2"
+    },
+    {
+      "type": "source",
+      "url": "- [https://innovirtuoso.com/ai-machine-learning/ai-agent-memory-context-engineering-build-assistants-that-remember-personalize-and-scale/](https://innovirtuoso.com/ai-machine-learning/ai-agent-memory-context-engineering-build-assistants-that-remember-personalize-and-scale/)",
+      "id": "source:53c89a5e283a"
+    },
+    {
+      "type": "source",
+      "url": "- [https://developers.openai.com/cookbook/examples/agents_sdk/session_memory](https://developers.openai.com/cookbook/examples/agents_sdk/session_memory)",
+      "id": "source:80b1e7ad17b2"
+    },
+    {
+      "type": "research",
+      "query": "Design a modular agent self enhancement API",
+      "summary": "SEAgent Framework: Modular, Evolving Agents Papers Videos Whiteboards Open Problems Email Digest Labs Pricing Updates Log in Sign up Research Explorer Papers Videos Whiteboards Open Problems Email Digest Labs AI Panorama Generator Hybridarium Pixel Art Bench Science Tweets AI Pixel Art Generator All GitHub - EvoAgentX/EvoAgentX: \ud83d\ude80 EvoAgentX: Building a Self-Evolving Ecosystem of AI Agents \u00b7 GitHub Skip to content Navigation Menu Toggle navigation Sign in Appearance settings Platform AI CODE CREA",
+      "source_count": 5,
+      "created_at": "2026-05-28T08:18:26.358148+00:00",
+      "id": "research:Design a modular agent self enhancement API:2026-05-28T08:18:26.358148+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://api.emergentmind.com/topics/seagent-framework](https://api.emergentmind.com/topics/seagent-framework)",
+      "id": "source:f9d0f1d43a9c"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/EvoAgentX/EvoAgentX](https://github.com/EvoAgentX/EvoAgentX)",
+      "id": "source:6b2350bdafa5"
+    },
+    {
+      "type": "source",
+      "url": "- [https://blogs.mulesoft.com/automation/api-design-for-agentic-ai/](https://blogs.mulesoft.com/automation/api-design-for-agentic-ai/)",
+      "id": "source:aa31c309ce6c"
+    },
+    {
+      "type": "source",
+      "url": "- [https://dev.to/exploredataaiml/building-intelligent-ai-agents-with-modular-reinforcement-learning-323c](https://dev.to/exploredataaiml/building-intelligent-ai-agents-with-modular-reinforcement-learning-323c)",
+      "id": "source:b6df23d2ead9"
+    },
+    {
+      "type": "source",
+      "url": "- [https://arxiv.org/pdf/2511.10395](https://arxiv.org/pdf/2511.10395)",
+      "id": "source:f5001881b850"
+    },
+    {
+      "type": "research",
+      "query": "Latest developments in AI Personal Assistant Design 2026",
+      "summary": "10 Best AI Personal Assistants in 2026 | Dume.ai | Dume.ai Dume.ai Dume Cowork New Dume for Chrome New Resources Pricing Login Try for Free Dume Cowork Dume for Chrome Resources Documentation Blogs Use Cases Whats New Security Affiliate Program Pricing On this page What Are AI Personal Assistants? W Best AI Personal Assistants of 2026 About Us Team Trending Contact Us Advertise Promote UAE Edition \u0939\u093f\u0928\u094d\u200d\u0926\u0940 Books ePaper Insights Cryptocurrencies Gadgets Stocks Magazines Industry Geography Media Ne",
+      "source_count": 5,
+      "created_at": "2026-05-28T08:30:49.731522+00:00",
+      "id": "research:Latest developments in AI Personal Assistant Design 2026:2026-05-28T08:30:49.731522+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://www.analyticsinsight.net/artificial-intelligence/top-10-ai-personal-assistants-in-2026](https://www.analyticsinsight.net/artificial-intelligence/top-10-ai-personal-assistants-in-2026)",
+      "id": "source:6e194aaa3611"
+    },
+    {
+      "type": "source",
+      "url": "- [https://blog.9cv9.com/top-10-ai-personal-assistants-you-need-to-know-in-2026/](https://blog.9cv9.com/top-10-ai-personal-assistants-you-need-to-know-in-2026/)",
+      "id": "source:88f117734511"
+    },
+    {
+      "type": "research",
+      "query": "free LLM provider solutions",
+      "summary": "15 Best Free LLM APIs 2026: Tested Limits, No Credit Card - TokenMix Blog TokenMix Research Lab \u00b7 2026-04-02 15 Best Free LLM APIs in 2026: Tested Limits, Code Examples, and How Far Free Actually Gets You Last Updated: 2026-04-29 Author: TokenMix Research Lab Top 3 free LLM APIs in 2026: Google AI S Free LLM API Directory | 45+ Free AI Providers (2026) Cookie Consent By continuing to use our site, you accept our use of cookies. Learn more Accept Decline Free-LLM .com Intelligence for everyone Di",
+      "source_count": 5,
+      "created_at": "2026-05-28T08:57:57.632662+00:00",
+      "id": "research:free LLM provider solutions:2026-05-28T08:57:57.632662+00:00"
+    },
+    {
+      "type": "source",
+      "url": "- [https://tokenmix.ai/blog/free-llm-api](https://tokenmix.ai/blog/free-llm-api)",
+      "id": "source:9c0dc56e8a2b"
+    },
+    {
+      "type": "source",
+      "url": "- [https://free-llm.com/](https://free-llm.com/)",
+      "id": "source:ee80ad77b522"
+    },
+    {
+      "type": "source",
+      "url": "- [https://github.com/nejib1/Free-LLM](https://github.com/nejib1/Free-LLM)",
+      "id": "source:d700be319604"
+    },
+    {
+      "type": "source",
+      "url": "- [https://lmspeed.net/free](https://lmspeed.net/free)",
+      "id": "source:9d17f71e03a0"
+    },
+    {
+      "type": "source",
+      "url": "- [https://androidexperto.com/15-free-llm-apis-you-can-use-in-2026/](https://androidexperto.com/15-free-llm-apis-you-can-use-in-2026/)",
+      "id": "source:f1266056954a"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "cites",
+      "source": "research:AI driven personalized knowledge management systems 2026:2026-05-26T10:53:41.995044+00:00",
+      "target": "source:28d204dd4fb2"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI driven personalized knowledge management systems 2026:2026-05-26T10:53:41.995044+00:00",
+      "target": "source:f9f474d39157"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI driven personalized knowledge management systems 2026:2026-05-26T10:53:41.995044+00:00",
+      "target": "source:6730ccce423b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI driven personalized knowledge management systems 2026:2026-05-26T10:53:41.995044+00:00",
+      "target": "source:9b0922527347"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI driven personalized knowledge management systems 2026:2026-05-26T10:53:41.995044+00:00",
+      "target": "source:7d64608ba7e5"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI memory management systems agent memory architectures RAG :2026-05-26T11:04:25.204248+00:00",
+      "target": "source:1fb020a8b637"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI memory management systems agent memory architectures RAG :2026-05-26T11:04:25.204248+00:00",
+      "target": "source:7a9a1e3bde5f"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI memory management systems agent memory architectures RAG :2026-05-26T11:04:25.204248+00:00",
+      "target": "source:a5f209f4cac1"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI memory management systems agent memory architectures RAG :2026-05-26T11:04:25.204248+00:00",
+      "target": "source:57c18e15f2f8"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI memory management systems agent memory architectures RAG :2026-05-26T11:04:25.204248+00:00",
+      "target": "source:92ceac18999c"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings for personalized memory:2026-05-26T11:06:48.519435+00:00",
+      "target": "source:7531d0afd074"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings for personalized memory:2026-05-26T11:06:48.519435+00:00",
+      "target": "source:05026bf98eb7"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings for personalized memory:2026-05-26T11:06:48.519435+00:00",
+      "target": "source:fbc5d5f182ff"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings for personalized memory:2026-05-26T11:06:48.519435+00:00",
+      "target": "source:a7377effd181"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings for personalized memory:2026-05-26T11:06:48.519435+00:00",
+      "target": "source:ebac84511b0b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:09.140292+00:00",
+      "target": "source:d2560be98e36"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:09.140292+00:00",
+      "target": "source:4c29fe77a9f9"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:09.140292+00:00",
+      "target": "source:63cae3c78f76"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:09.140292+00:00",
+      "target": "source:ec01fcafcbc0"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:09.140292+00:00",
+      "target": "source:a6b139b5998d"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:36.662629+00:00",
+      "target": "source:3a3c0059e6c7"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:36.662629+00:00",
+      "target": "source:e57d03373cd8"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:54.842652+00:00",
+      "target": "source:d2560be98e36"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:54.842652+00:00",
+      "target": "source:4c29fe77a9f9"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:54.842652+00:00",
+      "target": "source:6094cc927124"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:54.842652+00:00",
+      "target": "source:ec01fcafcbc0"
+    },
+    {
+      "relation": "cites",
+      "source": "research:memory augmented neural networks memory retrieval 2026:2026-05-26T11:07:54.842652+00:00",
+      "target": "source:7fcc93a8350b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:long term memory for AI agents retrieval augmented generatio:2026-05-26T11:08:02.183936+00:00",
+      "target": "source:7a9a1e3bde5f"
+    },
+    {
+      "relation": "cites",
+      "source": "research:long term memory for AI agents retrieval augmented generatio:2026-05-26T11:08:02.183936+00:00",
+      "target": "source:f929d77a3dfc"
+    },
+    {
+      "relation": "cites",
+      "source": "research:long term memory for AI agents retrieval augmented generatio:2026-05-26T11:08:02.183936+00:00",
+      "target": "source:f3bdc813f116"
+    },
+    {
+      "relation": "cites",
+      "source": "research:long term memory for AI agents retrieval augmented generatio:2026-05-26T11:08:02.183936+00:00",
+      "target": "source:675c86cc994a"
+    },
+    {
+      "relation": "cites",
+      "source": "research:long term memory for AI agents retrieval augmented generatio:2026-05-26T11:08:02.183936+00:00",
+      "target": "source:3f9c972fb3ab"
+    },
+    {
+      "relation": "cites",
+      "source": "research:quantum computing applications:2026-05-26T12:09:07.304128+00:00",
+      "target": "source:1bfac191939b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:quantum computing applications:2026-05-26T12:09:07.304128+00:00",
+      "target": "source:8a65f74ff5ca"
+    },
+    {
+      "relation": "cites",
+      "source": "research:quantum computing applications:2026-05-26T12:09:07.304128+00:00",
+      "target": "source:da008da05637"
+    },
+    {
+      "relation": "cites",
+      "source": "research:quantum computing applications:2026-05-26T12:09:07.304128+00:00",
+      "target": "source:a80d4f75548b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:quantum computing applications:2026-05-26T12:09:07.304128+00:00",
+      "target": "source:9a6a23d80396"
+    },
+    {
+      "relation": "cites",
+      "source": "research:renewable energy storage technologies:2026-05-26T12:16:40.697105+00:00",
+      "target": "source:f89a64608bc8"
+    },
+    {
+      "relation": "cites",
+      "source": "research:renewable energy storage technologies:2026-05-26T12:16:40.697105+00:00",
+      "target": "source:bf03b99331a6"
+    },
+    {
+      "relation": "cites",
+      "source": "research:renewable energy storage technologies:2026-05-26T12:16:40.697105+00:00",
+      "target": "source:76dbd9ee84b2"
+    },
+    {
+      "relation": "cites",
+      "source": "research:renewable energy storage technologies:2026-05-26T12:16:40.697105+00:00",
+      "target": "source:31f0b4132ccb"
+    },
+    {
+      "relation": "cites",
+      "source": "research:renewable energy storage technologies:2026-05-26T12:16:40.697105+00:00",
+      "target": "source:9b11fe0fbc36"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:33:03.128981+00:00",
+      "target": "source:e4433aa316de"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:33:03.128981+00:00",
+      "target": "source:2d00a444b5b9"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:33:03.128981+00:00",
+      "target": "source:522c468e5b64"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:33:03.128981+00:00",
+      "target": "source:b9295380f70c"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:33:03.128981+00:00",
+      "target": "source:094eba5fc443"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:34:08.263006+00:00",
+      "target": "source:e4433aa316de"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:34:08.263006+00:00",
+      "target": "source:57fa954519f4"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:34:08.263006+00:00",
+      "target": "source:2d00a444b5b9"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:34:08.263006+00:00",
+      "target": "source:522c468e5b64"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of micros:2026-05-26T12:34:08.263006+00:00",
+      "target": "source:b9295380f70c"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of event-:2026-05-26T12:35:40.793434+00:00",
+      "target": "source:12f8def44674"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of event-:2026-05-26T12:35:40.793434+00:00",
+      "target": "source:fc474eba7a05"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of event-:2026-05-26T12:35:40.793434+00:00",
+      "target": "source:d9d13ceb4a6e"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of event-:2026-05-26T12:35:40.793434+00:00",
+      "target": "source:bed6a92bacee"
+    },
+    {
+      "relation": "cites",
+      "source": "research:best practices, design patterns, and current state of event-:2026-05-26T12:35:40.793434+00:00",
+      "target": "source:f2ee55a9b4f4"
+    },
+    {
+      "relation": "cites",
+      "source": "research:distributed system coherence patterns 2025 2026 eventual con:2026-05-27T08:40:59.642476+00:00",
+      "target": "source:efc07a0d2a3e"
+    },
+    {
+      "relation": "cites",
+      "source": "research:distributed system coherence patterns 2025 2026 eventual con:2026-05-27T08:40:59.642476+00:00",
+      "target": "source:0a8d5254d2e0"
+    },
+    {
+      "relation": "cites",
+      "source": "research:distributed system coherence patterns 2025 2026 eventual con:2026-05-27T08:40:59.642476+00:00",
+      "target": "source:21c2015b2ce7"
+    },
+    {
+      "relation": "cites",
+      "source": "research:distributed system coherence patterns 2025 2026 eventual con:2026-05-27T08:40:59.642476+00:00",
+      "target": "source:8fbb55825b88"
+    },
+    {
+      "relation": "cites",
+      "source": "research:distributed system coherence patterns 2025 2026 eventual con:2026-05-27T08:40:59.642476+00:00",
+      "target": "source:66593c6bf277"
+    },
+    {
+      "relation": "cites",
+      "source": "research:fault tolerance patterns AI agent systems redundancy failove:2026-05-27T08:41:12.707800+00:00",
+      "target": "source:0b6491c0be64"
+    },
+    {
+      "relation": "cites",
+      "source": "research:fault tolerance patterns AI agent systems redundancy failove:2026-05-27T08:41:12.707800+00:00",
+      "target": "source:384bb0d9c97d"
+    },
+    {
+      "relation": "cites",
+      "source": "research:fault tolerance patterns AI agent systems redundancy failove:2026-05-27T08:41:12.707800+00:00",
+      "target": "source:682dc29439cb"
+    },
+    {
+      "relation": "cites",
+      "source": "research:fault tolerance patterns AI agent systems redundancy failove:2026-05-27T08:41:12.707800+00:00",
+      "target": "source:c196981a0db8"
+    },
+    {
+      "relation": "cites",
+      "source": "research:fault tolerance patterns AI agent systems redundancy failove:2026-05-27T08:41:12.707800+00:00",
+      "target": "source:f5c8bdd55537"
+    },
+    {
+      "relation": "cites",
+      "source": "research:agent context engineering harness design patterns 2026:2026-05-27T10:42:07.952448+00:00",
+      "target": "source:286e88b5fedc"
+    },
+    {
+      "relation": "cites",
+      "source": "research:agent context engineering harness design patterns 2026:2026-05-27T10:42:07.952448+00:00",
+      "target": "source:33eea85a1fd2"
+    },
+    {
+      "relation": "cites",
+      "source": "research:agent context engineering harness design patterns 2026:2026-05-27T10:42:07.952448+00:00",
+      "target": "source:33f1587da666"
+    },
+    {
+      "relation": "cites",
+      "source": "research:agent context engineering harness design patterns 2026:2026-05-27T10:42:07.952448+00:00",
+      "target": "source:d277363ee339"
+    },
+    {
+      "relation": "cites",
+      "source": "research:agent context engineering harness design patterns 2026:2026-05-27T10:42:07.952448+00:00",
+      "target": "source:52fa9ec56896"
+    },
+    {
+      "relation": "cites",
+      "source": "research:multi-agent orchestration coordination patterns frameworks 2:2026-05-27T10:42:27.494770+00:00",
+      "target": "source:65398cac2fec"
+    },
+    {
+      "relation": "cites",
+      "source": "research:multi-agent orchestration coordination patterns frameworks 2:2026-05-27T10:42:27.494770+00:00",
+      "target": "source:d25f66e9712e"
+    },
+    {
+      "relation": "cites",
+      "source": "research:multi-agent orchestration coordination patterns frameworks 2:2026-05-27T10:42:27.494770+00:00",
+      "target": "source:a2ba3294f5c4"
+    },
+    {
+      "relation": "cites",
+      "source": "research:multi-agent orchestration coordination patterns frameworks 2:2026-05-27T10:42:27.494770+00:00",
+      "target": "source:0629f6f02c5b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:multi-agent orchestration coordination patterns frameworks 2:2026-05-27T10:42:27.494770+00:00",
+      "target": "source:27127d5a6476"
+    },
+    {
+      "relation": "cites",
+      "source": "research:self-improving AI agents recursive self-improvement autonomo:2026-05-27T10:42:43.924008+00:00",
+      "target": "source:fd27204a4121"
+    },
+    {
+      "relation": "cites",
+      "source": "research:self-improving AI agents recursive self-improvement autonomo:2026-05-27T10:42:43.924008+00:00",
+      "target": "source:9c0cb87a8e11"
+    },
+    {
+      "relation": "cites",
+      "source": "research:self-improving AI agents recursive self-improvement autonomo:2026-05-27T10:42:43.924008+00:00",
+      "target": "source:5d16234c3673"
+    },
+    {
+      "relation": "cites",
+      "source": "research:self-improving AI agents recursive self-improvement autonomo:2026-05-27T10:42:43.924008+00:00",
+      "target": "source:9e2ea7cd9e1c"
+    },
+    {
+      "relation": "cites",
+      "source": "research:self-improving AI agents recursive self-improvement autonomo:2026-05-27T10:42:43.924008+00:00",
+      "target": "source:1d9b8b407623"
+    },
+    {
+      "relation": "cites",
+      "source": "research:LLM context window optimization compaction summarization 202:2026-05-27T10:43:45.875287+00:00",
+      "target": "source:a4d0a9916ff3"
+    },
+    {
+      "relation": "cites",
+      "source": "research:LLM context window optimization compaction summarization 202:2026-05-27T10:43:45.875287+00:00",
+      "target": "source:4a370017b831"
+    },
+    {
+      "relation": "cites",
+      "source": "research:LLM context window optimization compaction summarization 202:2026-05-27T10:43:45.875287+00:00",
+      "target": "source:033eb0d03561"
+    },
+    {
+      "relation": "cites",
+      "source": "research:LLM context window optimization compaction summarization 202:2026-05-27T10:43:45.875287+00:00",
+      "target": "source:87812c9e1870"
+    },
+    {
+      "relation": "cites",
+      "source": "research:LLM context window optimization compaction summarization 202:2026-05-27T10:43:45.875287+00:00",
+      "target": "source:4a9227ebb073"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings agents retrieval augmented genera:2026-05-27T10:44:06.988293+00:00",
+      "target": "source:d7d7e695e3be"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings agents retrieval augmented genera:2026-05-27T10:44:06.988293+00:00",
+      "target": "source:8284ee7e720a"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings agents retrieval augmented genera:2026-05-27T10:44:06.988293+00:00",
+      "target": "source:09718c7ac745"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings agents retrieval augmented genera:2026-05-27T10:44:06.988293+00:00",
+      "target": "source:4920c03ca977"
+    },
+    {
+      "relation": "cites",
+      "source": "research:knowledge graph embeddings agents retrieval augmented genera:2026-05-27T10:44:06.988293+00:00",
+      "target": "source:31c58183e746"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Real-time Vault Watcher design and implementation:2026-05-28T02:46:09.083503+00:00",
+      "target": "source:132da1d41132"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Real-time Vault Watcher design and implementation:2026-05-28T02:46:09.083503+00:00",
+      "target": "source:9b2be4be129d"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Real-time Vault Watcher design and implementation:2026-05-28T02:46:09.083503+00:00",
+      "target": "source:36a5d884a27e"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Real-time Vault Watcher design and implementation:2026-05-28T02:46:09.083503+00:00",
+      "target": "source:e422813f31a2"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Real-time Vault Watcher design and implementation:2026-05-28T02:46:09.083503+00:00",
+      "target": "source:1e7123ebe08b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Context Compression Engine design:2026-05-28T02:47:01.403518+00:00",
+      "target": "source:547475a52c45"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Context Compression Engine design:2026-05-28T02:47:01.403518+00:00",
+      "target": "source:3b710e4d1729"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Context Compression Engine design:2026-05-28T02:47:01.403518+00:00",
+      "target": "source:25f892a158e7"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Context Compression Engine design:2026-05-28T02:47:01.403518+00:00",
+      "target": "source:be64040c0584"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Ilium Context Compression Engine design:2026-05-28T02:47:01.403518+00:00",
+      "target": "source:1cb01faeb7cd"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI Personal Assistant Design 2026:2026-05-28T07:07:23.164840+00:00",
+      "target": "source:8a25d98879e2"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI Personal Assistant Design 2026:2026-05-28T07:07:23.164840+00:00",
+      "target": "source:40d7af9fa16b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI Personal Assistant Design 2026:2026-05-28T07:07:23.164840+00:00",
+      "target": "source:ee8014887130"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI Personal Assistant Design 2026:2026-05-28T07:07:23.164840+00:00",
+      "target": "source:9d99325a2e45"
+    },
+    {
+      "relation": "cites",
+      "source": "research:AI Personal Assistant Design 2026:2026-05-28T07:07:23.164840+00:00",
+      "target": "source:c75d412b7e6e"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Explore personalization & adaptation for AI assistants:2026-05-28T08:17:38.261646+00:00",
+      "target": "source:237e50cbde46"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Explore personalization & adaptation for AI assistants:2026-05-28T08:17:38.261646+00:00",
+      "target": "source:729225cb3303"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Explore personalization & adaptation for AI assistants:2026-05-28T08:17:38.261646+00:00",
+      "target": "source:4095803d3f21"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Explore personalization & adaptation for AI assistants:2026-05-28T08:17:38.261646+00:00",
+      "target": "source:1ec753ea8442"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Explore personalization & adaptation for AI assistants:2026-05-28T08:17:38.261646+00:00",
+      "target": "source:f5fc968a7165"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Prototype a context compression engine for AI assistants:2026-05-28T08:18:03.835886+00:00",
+      "target": "source:547475a52c45"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Prototype a context compression engine for AI assistants:2026-05-28T08:18:03.835886+00:00",
+      "target": "source:db1dfb829c87"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Prototype a context compression engine for AI assistants:2026-05-28T08:18:03.835886+00:00",
+      "target": "source:0471e3466cf2"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Prototype a context compression engine for AI assistants:2026-05-28T08:18:03.835886+00:00",
+      "target": "source:53c89a5e283a"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Prototype a context compression engine for AI assistants:2026-05-28T08:18:03.835886+00:00",
+      "target": "source:80b1e7ad17b2"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Design a modular agent self enhancement API:2026-05-28T08:18:26.358148+00:00",
+      "target": "source:f9d0f1d43a9c"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Design a modular agent self enhancement API:2026-05-28T08:18:26.358148+00:00",
+      "target": "source:6b2350bdafa5"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Design a modular agent self enhancement API:2026-05-28T08:18:26.358148+00:00",
+      "target": "source:aa31c309ce6c"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Design a modular agent self enhancement API:2026-05-28T08:18:26.358148+00:00",
+      "target": "source:b6df23d2ead9"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Design a modular agent self enhancement API:2026-05-28T08:18:26.358148+00:00",
+      "target": "source:f5001881b850"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Latest developments in AI Personal Assistant Design 2026:2026-05-28T08:30:49.731522+00:00",
+      "target": "source:9d99325a2e45"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Latest developments in AI Personal Assistant Design 2026:2026-05-28T08:30:49.731522+00:00",
+      "target": "source:6e194aaa3611"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Latest developments in AI Personal Assistant Design 2026:2026-05-28T08:30:49.731522+00:00",
+      "target": "source:88f117734511"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Latest developments in AI Personal Assistant Design 2026:2026-05-28T08:30:49.731522+00:00",
+      "target": "source:40d7af9fa16b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:Latest developments in AI Personal Assistant Design 2026:2026-05-28T08:30:49.731522+00:00",
+      "target": "source:ee8014887130"
+    },
+    {
+      "relation": "cites",
+      "source": "research:free LLM provider solutions:2026-05-28T08:57:57.632662+00:00",
+      "target": "source:9c0dc56e8a2b"
+    },
+    {
+      "relation": "cites",
+      "source": "research:free LLM provider solutions:2026-05-28T08:57:57.632662+00:00",
+      "target": "source:ee80ad77b522"
+    },
+    {
+      "relation": "cites",
+      "source": "research:free LLM provider solutions:2026-05-28T08:57:57.632662+00:00",
+      "target": "source:d700be319604"
+    },
+    {
+      "relation": "cites",
+      "source": "research:free LLM provider solutions:2026-05-28T08:57:57.632662+00:00",
+      "target": "source:9d17f71e03a0"
+    },
+    {
+      "relation": "cites",
+      "source": "research:free LLM provider solutions:2026-05-28T08:57:57.632662+00:00",
+      "target": "source:f1266056954a"
+    }
+  ]
+}

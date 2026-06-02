@@ -1,0 +1,21 @@
+{
+  "event": "card_created",
+  "filter": {"label": "feature"},
+  "actions": [
+    {
+      "agent": "effective-context-generator",
+      "action": "generate",
+      "params": {"feature": "${card.title_slug}", "stage": "planning"}
+    },
+    {
+      "agent": "effective-context-generator",
+      "action": "generate",
+      "params": {"feature": "${card.title_slug}", "stage": "research"}
+    },
+    {
+      "agent": "effective-context-generator",
+      "action": "generate",
+      "params": {"feature": "${card.title_slug}", "stage": "synthesis"}
+    }
+  ]
+}

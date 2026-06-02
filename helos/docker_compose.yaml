@@ -1,0 +1,46 @@
+version: "3.8"
+
+services:
+  helapi:
+    build:
+      context: .
+      dockerfile: Dockerfile.helapi
+    ports:
+      - "8100:8100"
+    volumes:
+      - C:\Ilium\helos:/helos
+      - C:\Users\Illum\Documents\Obsidian Vault:/vault
+      - C:\Users\Illum\AppData\Local\hermes:/hermes_config:ro
+    environment:
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+    networks:
+      - helos_net
+
+  helcon:
+    build:
+      context: .
+      dockerfile: Dockerfile.helcon
+    ports:
+      - "8501:8501"
+    environment:
+      - HELAPI_URL=http://helapi:8100
+    depends_on:
+      - helapi
+    networks:
+      - helos_net
+
+  chroma:
+    image: chromadb/chroma:latest
+    ports:
+      - "8200:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+    networks:
+      - helos_net
+
+volumes:
+  chroma_data:
+
+networks:
+  helos_net:
+    driver: bridge

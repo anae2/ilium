@@ -1,0 +1,10 @@
+{
+  "name": "helos-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Helos TypeScript bridge for OpenCode integration",
+  "type": "module",
+  "dependencies": {
+    "zod": "^4"
+  }
+}

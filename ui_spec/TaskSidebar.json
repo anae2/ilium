@@ -1,0 +1,12 @@
+{
+  "id": "TaskSidebar",
+  "layout": "grid",
+  "components": [
+    {
+      "type": "Button",
+      "id": "addTask",
+      "props": {"label": "Add Task", "color": "primary"},
+      "position": {"row": 0, "col": 0}
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "genes": {
+    "perception": {"type":"cell","path":"cell_perception"},
+    "reasoning":  {"type":"cell","path":"cell_reasoning"},
+    "actuation":  {"type":"cell","path":"cell_actuation"}
+  },
+  "regulation": [
+    {"source":"perception","target":"reasoning","type":"activation"},
+    {"source":"reasoning","target":"actuation","type":"activation"},
+    {"source":"actuation","target":"perception","type":"inhibition","delay":2}
+  ]
+}

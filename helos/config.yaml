@@ -1,0 +1,10 @@
+# Helos configuration file
+
+# Existing settings … (preserve existing content if any)
+
+hooks:
+  after_file_create: |
+    hermes skill run path-naming-optimizer \
+      --target_path "$(dirname \"$FILE_PATH\")" \
+      --dry_run false \
+      --auto_fix true

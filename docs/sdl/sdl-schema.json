@@ -1,0 +1,338 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ilium Surface Definition Language (SDL) Schema",
+  "description": "Schema for validating Surface Definition Language documents in the Ilium PKA system",
+  "type": "object",
+  "required": ["version", "metadata", "components"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "description": "SDL version",
+      "pattern": "^\\d+\\.\\d+$"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Metadata about the surface",
+      "required": ["title"],
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Human-readable title of the surface"
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the surface purpose"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Tags for categorizing the surface"
+        },
+        "author": {
+          "type": "string",
+          "description": "Author of the surface (can be system-generated)"
+        },
+        "created": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creation timestamp"
+        },
+        "modified": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last modification timestamp"
+        }
+      }
+    },
+    "components": {
+      "type": "array",
+      "description": "List of component instances in the surface",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["component", "id", "props"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier for this component instance within the surface"
+          },
+          "component": {
+            "type": "string",
+            "description": "Name of the trusted component type to instantiate",
+            "pattern": "^[A-Z][a-zA-Z0-9]*$"
+          },
+          "props": {
+            "type": "object",
+            "description": "Properties to pass to the component",
+            "additionalProperties": true
+          },
+          "style": {
+            "type": "object",
+            "description": "Inline style overrides for the component",
+            "additionalProperties": {
+              "type": ["string", "number"]
+            }
+          },
+          "layout": {
+            "type": "object",
+            "description": "Layout properties (position, size, etc.)",
+            "properties": {
+              "position": {
+                "type": "object",
+                "properties": {
+                  "x": { "type": "number" },
+                  "y": { "type": "number" },
+                  "z": { "type": "number", "default": 0 }
+                }
+              },
+              "size": {
+                "type": "object",
+                "properties": {
+                  "width": { "type": ["number", "string"] },
+                  "height": { "type": ["number", "string"] }
+                }
+              },
+              "margin": {
+                "type": "object",
+                "properties": {
+                  "top": { "type": "number", "default": 0 },
+                  "right": { "type": "number", "default": 0 },
+                  "bottom": { "type": "number", "default": 0 },
+                  "left": { "type": "number", "default": 0 }
+                }
+              },
+              "padding": {
+                "type": "object",
+                "properties": {
+                  "top": { "type": "number", "default": 0 },
+                  "right": { "type": "number", "default": 0 },
+                  "bottom": { "type": "number", "default": 0 },
+                  "left": { "type": "number", "default": 0 }
+                }
+              }
+            }
+          },
+          "visibility": {
+            "type": "object",
+            "description": "Visibility and conditional rendering rules",
+            "properties": {
+              "show": {
+                "oneOf": [
+                  { "type": "boolean" },
+                  {
+                    "type": "object",
+                    "description": "Conditional expression for showing/hiding",
+                    "required": ["condition"],
+                    "properties": {
+                      "condition": {
+                        "type": "string",
+                        "description": "Expression that evaluates to boolean (e.g., \'data.user.isAdmin\')"
+                      },
+                      "dataSources": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        },
+                        "description": "Data sources referenced in the condition"
+                      }
+                    }
+                  }
+                ]
+              },
+              "animation": {
+                "type": "string",
+                "enum": ["fade", "slide", "none"],
+                "default": "none"
+              }
+            }
+          }
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "description": "Overall layout configuration for the surface",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["fixed", "fluid", "grid", "flex"],
+          "default": "fluid"
+        },
+        "grid": {
+          "type": "object",
+          "description": "Grid layout configuration",
+          "properties": {
+            "columns": {
+              "type": "string",
+              "description": "CSS grid-template-columns value (e.g., \'repeat(12, 1fr)\')"
+            },
+            "rows": {
+              "type": "string",
+              "description": "CSS grid-template-rows value"
+            },
+            "gap": {
+              "type": "object",
+              "properties": {
+                "row": { "type": "string", "default": "1rem" },
+                "column": { "type": "string", "default": "1rem" }
+              }
+            }
+          }
+        },
+        "flex": {
+          "type": "object",
+          "description": "Flexbox layout configuration",
+          "properties": {
+            "direction": {
+              "type": "string",
+              "enum": ["row", "column", "row-reverse", "column-reverse"],
+              "default": "row"
+            },
+            "wrap": {
+              "type": "string",
+              "enum": ["nowrap", "wrap", "wrap-reverse"],
+              "default": "nowrap"
+            },
+            "justifyContent": {
+              "type": "string",
+              "enum": ["flex-start", "flex-end", "center", "space-between", "space-around", "space-evenly"],
+              "default": "flex-start"
+            },
+            "alignItems": {
+              "type": "string",
+              "enum": ["stretch", "flex-start", "flex-end", "center", "baseline"],
+              "default": "stretch"
+            },
+            "alignContent": {
+              "type": "string",
+              "enum": ["stretch", "flex-start", "flex-end", "center", "space-between", "space-around"],
+              "default": "stretch"
+            }
+          }
+        }
+      }
+    },
+    "styles": {
+      "type": "object",
+      "description": "Global styles and theming for the surface",
+      "properties": {
+        "theme": {
+          "type": "string",
+          "enum": ["light", "dark", "system"],
+          "default": "system"
+        },
+        "colorScheme": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Custom color scheme overrides"
+        },
+        "typography": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Typography settings (font sizes, families, etc.)"
+        },
+        "spacing": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number"
+          },
+          "description": "Spacing scale (e.g., for margin/padding)"
+        }
+      }
+    },
+    "data": {
+      "type": "object",
+      "description": "Data sources and bindings available to the surface",
+      "properties": {
+        "sources": {
+          "type": "array",
+          "description": "External data sources (e.g., Graphiti queries, agent stores)",
+          "items": {
+            "type": "object",
+            "required": ["id", "type"],
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "Identifier for the data source"
+              },
+              "type": {
+                "type": "string",
+                "enum": ["graphiti", "agentStore", "static", "externalApi"]
+                },
+                "description": "Type of data source"
+              },
+              "config": {
+                "type": "object",
+                "description": "Configuration specific to the data source type",
+                "additionalProperties": true
+              }
+            }
+          }
+        },
+        "context": {
+          "type": "object",
+          "description": "Data context made available to components (mapped from sources)",
+          "additionalProperties": {
+            "oneOf": [
+              { "type": "string" },
+              { "type": "number" },
+              { "type": "boolean" },
+              { "type": "array" },
+              { "type": "object" },
+              { "type": "null" }
+            ]
+          }
+        }
+      }
+    },
+    "interactions": {
+      "type": "array",
+      "description": "Surface-level interactions and event handlers",
+      "items": {
+        "type": "object",
+        "required": ["event", "handler"],
+        "properties": {
+          "event": {
+            "type": "string",
+            "description": "Event name (e.g., \'onMount\', \'onClick\', \'onDataChange\')"
+          },
+          "target": {
+            "type": "string",
+            "description": "Optional component ID that this event targets (if not surface-wide)"
+          },
+          "handler": {
+            "oneOf": [
+              {
+                "type": "string",
+                "description": "Name of a predefined action or function to call"
+              },
+              {
+                "type": "object",
+                "description": "Inline action definition",
+                "required": ["type"],
+                "properties": {
+                  "type": {
+                    "type": "string",
+                    "enum": ["setData", "callFunction", "navigate", "showNotification"]
+                  },
+                  "payload": {
+                    "type": "object",
+                    "description": "Payload for the action",
+                    "additionalProperties": true
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

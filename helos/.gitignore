@@ -1,0 +1,76 @@
+# === Helos .gitignore ===
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.local
+.env.production
+*.pem
+*.key
+helos_context.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+package-lock.json
+
+# Docker
+.docker/
+
+# ChromaDB (local vector store — machine-specific)
+.chromadb/
+chroma/
+*.sqlite3
+
+# Helos runtime (session state, caches)
+.helos/
+.cache/
+*.tmp
+*.bak
+
+# Vault (personal knowledge — keep private)
+vault/
+!.obsidian/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Logs
+*.log
+logs/
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Compiled
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+github token.txt

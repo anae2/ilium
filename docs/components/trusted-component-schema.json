@@ -1,0 +1,293 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ilium Trusted Component Registration Schema",
+  "description": "Schema for validating trusted component registrations in the Ilium PKA system",
+  "type": "object",
+  "required": ["componentName", "componentType", "props", "accessibility", "responsive"],
+  "properties": {
+    "componentName": {
+      "type": "string",
+      "description": "Unique name of the component",
+      "minLength": 1,
+      "pattern": "^[A-Z][a-zA-Z0-9]*$"
+    },
+    "componentType": {
+      "type": "string",
+      "description": "Category of the component",
+      "enum": ["display", "input", "layout", "navigation", "feedback", "visualization"]
+    },
+    "props": {
+      "type": "object",
+      "description": "Component properties interface",
+      "required": [],
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": ["type", "description"],
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["string", "number", "boolean", "array", "object", "function", "any"]
+              },
+              "description": {
+                "type": "string"
+              },
+              "required": {
+                "type": "boolean",
+                "default": false
+              },
+              "default": {},
+              "examples": {
+                "oneOf": [
+                  { "type": "string" },
+                  { "type": "number" },
+                  { "type": "boolean" },
+                  { "type": "array" },
+                  { "type": "object" },
+                  { "type": "null" }
+                ]
+              }
+            }
+          },
+          {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["type", "description"],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": ["string", "number", "boolean", "array", "object", "function", "any"]
+                },
+                "description": {
+                  "type": "string"
+                },
+                "required": {
+                  "type": "boolean"
+                },
+                "default": {},
+                "examples": {
+                  "oneOf": [
+                    { "type": "string" },
+                    { "type": "number" },
+                    { "type": "boolean" },
+                    { "type": "array" },
+                    { "type": "object" },
+                    { "type": "null" }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "accessibility": {
+      "type": "object",
+      "description": "Accessibility attributes and compliance",
+      "required": ["wcagCompliance", "keyboardNavigable", "screenReaderFriendly"],
+      "properties": {
+        "wcagCompliance": {
+          "type": "string",
+          "enum": ["A", "AA", "AAA"],
+          "description": "WCAG compliance level"
+        },
+        "keyboardNavigable": {
+          "type": "boolean",
+          "description": "Whether component is navigable via keyboard"
+        },
+        "screenReaderFriendly": {
+          "type": "boolean",
+          "description": "Whether component works well with screen readers"
+        },
+        "ariaRoles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "ARIA roles used by the component"
+        },
+        "colorContrast": {
+          "type": "object",
+          "description": "Color contrast ratios",
+          "properties": {
+            "textToBackground": {
+              "type": "number",
+              "minimum": 4.5,
+              "description": "Minimum contrast ratio for text"
+            },
+            "uiComponents": {
+              "type": "number",
+              "minimum": 3.0,
+              "description": "Minimum contrast ratio for UI components"
+            }
+          }
+        },
+        "focusManagement": {
+          "type": "object",
+          "description": "Focus management capabilities",
+          "properties": {
+            "visibleFocus": {
+              "type": "boolean",
+              "description": "Whether focus is visibly indicated"
+            },
+            "focusOrder": {
+              "type": "boolean",
+              "description": "Whether focus follows logical order"
+            },
+            "trapFocus": {
+              "type": "boolean",
+              "description": "Whether component can trap focus when needed"
+            }
+          }
+        }
+      }
+    },
+    "responsive": {
+      "type": "object",
+      "description": "Responsive behavior specifications",
+      "required": ["breakpoints", "layoutBehavior"],
+      "properties": {
+        "breakpoints": {
+          "type": "object",
+          "description": "CSS breakpoints the component responds to",
+          "properties": {
+            "mobile": {
+              "type": "number",
+              "description": "Maximum width for mobile (px)",
+              "default": 639
+            },
+            "tablecet": {
+              "type": "number",
+              "description": "Maximum width for tablet (px)",
+              "default": 1023
+            },
+            "desktop": {
+              "type": "number",
+              "description": "Minimum width for desktop (px)",
+              "default": 1024
+            }
+          }
+        },
+        "layoutBehavior": {
+          "type": "object",
+          "description": "How layout changes at different breakpoints",
+          "properties": {
+            "mobile": {
+              "type": "string",
+              "description": "Layout behavior on mobile devices"
+            },
+            "tablet": {
+              "type": "string",
+              "description": "Layout behavior on tablet devices"
+            },
+            "desktop": {
+              "type": "string",
+              "description": "Layout behavior on desktop devices"
+            }
+          }
+        },
+        "fluidScaling": {
+          "type": "boolean",
+          "description": "Whether component scales fluidly with container"
+        },
+        "orientationAware": {
+          "type": "boolean",
+          "description": "Whether component responds to orientation changes"
+        },
+        "touchTargets": {
+          "type": "object",
+          "description": "Touch target sizes",
+          "properties": {
+            "minimumWidth": {
+              "type": "number",
+              "minimum": 44,
+              "description": "Minimum touch target width (px)"
+            },
+            "minimumHeight": {
+              "type": "number",
+              "minimum": 44,
+              "description": "Minimum touch target height (px)"
+            }
+          }
+        }
+      }
+    },
+    "theme": {
+      "type": "object",
+      "description": "Theming capabilities",
+      "properties": {
+        "supportsDarkMode": {
+          "type": "boolean",
+          "description": "Whether component supports dark mode"
+        },
+        "supportsHighContrast": {
+          "type": "boolean",
+          "description": "Whether component supports high contrast mode"
+        },
+        "customProperties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "CSS custom properties the component exposes"
+        },
+        "colorScheme": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Supported color schemes"
+        }
+      }
+    },
+    "permissions": {
+      "type": "object",
+      "description": "Security and permission requirements",
+      "properties": {
+        "requiresAuthentication": {
+          "type": "boolean",
+          "description": "Whether component requires user authentication"
+        },
+        "dataAccess": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["none", "public", "private", "sensitive"]
+          },
+          "description": "What level of data access the component requires"
+        },
+        "externalConnections": {
+          "type": "boolean",
+          "description": "Whether component makes external network connections"
+        }
+      }
+    },
+    "performance": {
+      "type": "object",
+      "description": "Performance characteristics",
+      "properties": {
+        "lazyLoadable": {
+          "type": "boolean",
+          "description": "Whether component can be lazy-loaded"
+        },
+        "serverRenderable": {
+          "type": "boolean",
+          "description": "Whether component can be rendered on server"
+        },
+        "bundleSizeImpact": {
+          "type": "string",
+          "enum": ["minimal", "moderate", "significant"],
+          "description": "Impact on bundle size"
+        },
+        "updateFrequency": {
+          "type": "string",
+          "enum": ["static", "occasional", "frequent", "real-time"],
+          "description": "How frequently component updates"
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

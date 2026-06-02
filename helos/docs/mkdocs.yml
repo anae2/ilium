@@ -1,0 +1,28 @@
+site:
+  path: /docs
+
+markdown:
+  plugin: [[mkdocs_searchbars]]
+  plugin: [[mkdocs_nav]]
+  plugins:
+    - pymdownx.smartsite
+    - pymdownx.caret
+    - pymdownx.smarty
+    - pymdownx.inlineimages
+  theme: material
+
+nav:
+  - index.md
+  - guides/
+  - architecture/
+  - daimon-reference/
+
+plugins:
+  - markdown
+  - pymdownx.smartsite
+  - pymdownx.caret
+  - pymdownx.smarty
+  - pymdownx.inlineimages
+
+docs_dir: ./docs
+output_dir: ./docs-built

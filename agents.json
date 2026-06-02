@@ -1,0 +1,206 @@
+{
+  "agents": {
+    "hermes": [
+      {
+        "name": "system-orchestrator",
+        "description": "Primary agent responsible for system coordination and management in Hermes instances",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question", "task"],
+        "priority": "critical",
+        "autoStart": true,
+        "restartPolicy": "always"
+      },
+      {
+        "name": "resource-manager",
+        "description": "Manages system resources, allocation, and optimization for Hermes instances",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "high",
+        "autoStart": true,
+        "restartPolicy": "always"
+      },
+      {
+        "name": "security-monitor",
+        "description": "Monitors system security, access controls, and threat detection for Hermes instances",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "high",
+        "autoStart": true,
+        "restartPolicy": "always"
+      },
+      {
+        "name": "helos-integrator",
+        "description": "Manages integration and communication with Helos systems for Hermes instances",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "high",
+        "autoStart": true,
+        "restartPolicy": "always"
+      },
+      {
+        "name": "system-health-agent",
+        "description": "Monitors overall system health, performance, and stability for Hermes instances",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "high",
+        "autoStart": true,
+        "restartPolicy": "always"
+      }
+    ],
+    "opencode": [
+      {
+        "name": "feature-developer",
+        "description": "Agent responsible for implementing new features based on requirements",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "high",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "refactorer",
+        "description": "Agent that improves code structure and readability without changing functionality",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "test-writer",
+        "description": "Agent that creates and maintains test suites for the codebase",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "debugger",
+        "description": "Agent that identifies, diagnoses, and fixes bugs in the codebase",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "high",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "optimizer",
+        "description": "Agent that analyzes and improves performance, token usage, and efficiency",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "high",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "documentation-specialist",
+        "description": "Agent that creates and updates documentation for code and system functionality",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "dependency-manager",
+        "description": "Agent that handles package installations, updates, and dependency resolution",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "architecture-designer",
+        "description": "Agent that designs system architecture and makes high-level structural decisions",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "intent-processor",
+        "description": "Harness agent that converts natural-language commands into structured intent objects for UI development",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "high",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "ui-coding-agent",
+        "description": "Agent responsible for generating JSON-Patch for React files based on UI intents",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "high",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "layout-engine",
+        "description": "Agent that optimizes UI component ordering using MetaUI model",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "telemetry-agent",
+        "description": "Agent that streams UI events to the broker and aggregates metrics",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      },
+      {
+        "name": "hot-reload-service",
+        "description": "Service that pushes UI reload signals through WebSocket for instant updates",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep"],
+        "priority": "medium",
+        "autoStart": false,
+        "restartPolicy": "on-failure"
+      }
+    ],
+    "shared": [
+      {
+        "name": "system-administrator",
+        "description": "Core system administrator agent that manages agent lifecycle and system operations",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question", "task"],
+        "priority": "critical",
+        "autoStart": true,
+        "restartPolicy": "always",
+        "mode": "both"
+      },
+      {
+        "name": "self-update-agent",
+        "description": "Agent responsible for self-updating Ilium code without requiring restart",
+        "model": "nemotron-3-super-free",
+        "tools": ["read", "write", "edit", "bash", "glob", "grep", "question", "task"],
+        "priority": "high",
+        "autoStart": true,
+        "restartPolicy": "always",
+        "mode": "both"
+      }
+    ]
+  },
+  "agentExecutionRules": {
+    "hermesInstance": {
+      "requiredAgentTypes": ["system-orchestrator", "resource-manager", "security-monitor", "helos-integrator", "system-health-agent", "system-administrator", "self-update-agent"],
+      "optionalAgentTypes": ["feature-developer", "optimizer"], // Limited development capabilities in production
+      "maxConcurrentAgents": 10,
+      "resourceAllocation": "conservative"
+    },
+    "opencodeInstance": {
+      "requiredAgentTypes": ["system-administrator", "self-update-agent"],
+      "optionalAgentTypes": ["feature-developer", "refactorer", "test-writer", "debugger", "optimizer", "documentation-specialist", "dependency-manager", "architecture-designer", "intent-processor", "ui-coding-agent", "layout-engine", "telemetry-agent", "hot-reload-service"],
+      "maxConcurrentAgents": 15,
+      "resourceAllocation": "flexible"
+    }
+  }
+}
